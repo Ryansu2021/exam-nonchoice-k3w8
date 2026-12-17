@@ -697,6 +697,30 @@ const UNITS = [
  ['學習單 4','綜合練習','約 8 分','','兩題會考題，自己寫','練4'],
  ['評分問答','老師常問的問題','約 8 分','三、評分問答','用公告的指引回答','問'],
  ['收尾','回到班上','約 5 分｜操作 1′','收尾','先試一題','收'],
+ ['115 非選1','題目與數據','圖卡 8 張','非選圖卡（可加入）','115 年第 1 題・8 張','N1'],
+ ['115 非選1','讀懂題目','圖卡 2 張','','115 年第 1 題・2 張','N2'],
+ ['115 非選1','評分規準','圖卡 3 張','','115 年第 1 題・3 張','N3'],
+ ['115 非選1','解題脈絡','圖卡 17 張','','115 年第 1 題・17 張','N4'],
+ ['115 非選1','學生的迷思','圖卡 18 張','','115 年第 1 題・18 張','N5'],
+ ['115 非選2','題目與數據','圖卡 4 張','','115 年第 2 題・4 張','N6'],
+ ['115 非選2','零分成因','圖卡 3 張','','115 年第 2 題・3 張','N7'],
+ ['115 非選2','評分規準','圖卡 4 張','','115 年第 2 題・4 張','N8'],
+ ['115 非選2','幾何解析','圖卡 5 張','','115 年第 2 題・5 張','N9'],
+ ['115 非選2','學生的迷思','圖卡 4 張','','115 年第 2 題・4 張','N10'],
+ ['113 非選1','餐盤題：解題思路','圖卡 12 張','','113 年第 1 題・12 張','N11'],
+ ['113 非選2','圓桌題：多種解法','圖卡 10 張','','113 年第 2 題・10 張','N12'],
+ ['113 非選2','圓桌題：迷思與得分秘笈','圖卡 6 張','','113 年第 2 題・6 張','N13'],
+ ['110 非選','評量理由與評分規準','圖卡 5 張','','110 年・5 張・于珮琪老師製作','N14'],
+ ['110 非選1','碳足跡題：指引與樣卷','圖卡 13 張','','110 年第 1 題・13 張・于珮琪老師製作','N15'],
+ ['110 非選2','切蛋糕題：指引與樣卷','圖卡 13 張','','110 年第 2 題・13 張・于珮琪老師製作','N16'],
+ ['2。3 事','評分規準與提醒','圖卡 12 張','','2。3 事・12 張','N17'],
+ ['改編練習','拱形燈飾','約 6 分','改編練習題（可加入）','二次函數','R1'],
+ ['改編練習','劇場座位','約 6 分','','用符號表示規律','R2'],
+ ['改編練習','雷射反射','約 6 分','','相似三角形','R3'],
+ ['改編練習','倉庫貨架','約 6 分','','兩個上限','R4'],
+ ['改編練習','餐盤裝盒','約 6 分','','圓與直線的位置關係','R5'],
+ ['改編練習','圓形紙板','約 6 分','','弧長與弦','R6'],
+ ['改編練習','綜合堅果','約 6 分','','成本與列方程式','R7'],
  ['加題','現場加題','依現場需求','現場加題','依需求加入的頁','庫']
 ];
 const usub = U=>(U[4]!=null ? U[4] : '');
@@ -728,7 +752,9 @@ const ACT = {
  goal: {id:'goal', type:'text', q:'回到班上：我想讓＿＿＿的學生，從＿級分走到＿級分，先試＿＿＿'}};
 const ACTS = Object.values(ACT);
 const ACTN = AFTER ? N('研習現場用手機作答的題目。') : INTON ? N('用手機在研習互動頁作答（整場同一個連結）。') : N(SLIDO);
-const OPT = {}, OB = n=>({b:'optbars',n}), BANK = {}, NQ = [], NQ_SEC = [], NQK = [];
+const OPT = {}, OB = n=>({b:'optbars',n}), BANK = {}, NQ = ["a/7a9e3eed757e35fb.webp", "a/b31c32c71f879932.webp", "a/90f8aa57027d8cea.webp", "a/d6a4451f3c4f3443.webp", "a/68a24b5036f43960.webp", "a/986d40f4dfffeb9a.webp", "a/04740d8414171d9a.webp", "a/68a24b5036f43960.webp", "a/6ad17672555d5fa2.webp", "a/9f8deeefd3f28006.webp", "a/d04b0e1e1a1e191a.webp", "a/d44747809e3f07a0.webp", "a/b5ef8185966ac23e.webp", "a/071edcc8ac971972.webp", "a/b5cc227b8f2f20c5.webp", "a/1bc301685d566df7.webp", "a/f556d1a00d4b55aa.webp", "a/4e3ef5a5ff88debb.webp", "a/a553e736ae187021.webp", "a/f23e229ef60ac616.webp", "a/c798085e58ade72c.webp", "a/a6c4518265ec2046.webp", "a/fafdc49c875a7aac.webp", "a/56ebfb64fcc1e6d9.webp", "a/ffeb24ab90f6279f.webp", "a/cd0675b80710311c.webp", "a/8fae65de192e3105.webp", "a/84449677a454e33e.webp", "a/11950070462b02db.webp", "a/e6cd76bf5c7028dc.webp", "a/1a66d66eee52ba75.webp", "a/e332ec240d09cd35.webp", "a/df341c2c0e5b53c2.webp", "a/6ad5cbdfdb651a28.webp", "a/3da2ed27dd588bef.webp", "a/e57890a72de34a00.webp", "a/12c38568c8c556e1.webp", "a/12c38568c8c556e1.webp", "a/e0ac58c0c40ad897.webp", "a/d6de3e8272759b52.webp", "a/be47fbb2ad0f6d90.webp", "a/be47fbb2ad0f6d90.webp", "a/8ba2542382cffaef.webp", "a/6b32933a6aeb2bb4.webp", "a/dfba06cf77e6c0e8.webp", "a/a236a32912c23514.webp", "a/f9c0eadc6ed53053.webp", "a/2a450d4366caea09.webp", "a/b02b12d919080a39.webp", "a/794f124a0a69a587.webp", "a/5b5ce0c7ebf7abfd.webp", "a/8c240635695fce72.webp", "a/8e756fc34bc7bfc8.webp", "a/324105b2d8ee4b38.webp", "a/b4e55428c09aadc8.webp", "a/c0ebaf260670797e.webp", "a/97ede30cbe8adcc5.webp", "a/ceb3c9996b228311.webp", "a/a26f2a0f49a4530d.webp", "a/f608ea0f347ee7b3.webp", "a/3a9335450d757612.webp", "a/3e19e68409af3c1c.webp", "a/cd4e4d3d7ee2f858.webp", "a/1a48b5f1c0eab2b3.webp", "a/86a6bc4d1b03ee97.webp", "a/8508fef1f18d056d.webp", "a/525aaf4572aff120.webp", "a/ea7c61b3b5444203.webp", "a/e6d55e7408b73270.webp", "a/65a4fe5f0e3fc492.webp", "a/355c371bba0fbb00.webp", "a/91563be0c05334d1.webp", "a/1cc82f3845e9acc6.webp", "a/4a40dae7fe02d2e7.webp", "a/c7eacc102fc2c319.webp", "a/53d67552ae224b55.webp", "a/a8ef7f15bf43e42a.webp", "a/4ac6a07e6863bff8.webp", "a/c81d08e7ca3e5045.webp", "a/f06f6895f9867f9f.webp", "a/9973bc8d98d7947b.webp", "a/f334c8c6582a7a0c.webp", "a/01adc05370e82027.webp", "a/ad7771d027d02c85.webp", "a/b33757e0f80144a8.webp", "a/13848dea32d7f4d3.webp", "a/e98abdf5dd265d22.webp", "a/a9c767c65bb23a1e.webp", "a/91f999e0f32f3072.webp", "a/adf67c181c7e7045.webp", "a/cdb6e1cbad45c05f.webp", "a/1466f9ee3047e485.webp", "a/c908370a6cf83ed6.webp", "a/a63122735b986cbb.webp", "a/10e90850013ebb48.webp", "a/be23f365904d7708.webp", "a/0659a8cf236d146e.webp", "a/2670001e39013a2a.webp", "a/88975183d0f0558b.webp", "a/77b9a6953c867b89.webp", "a/c570a657bd9eabdd.webp", "a/84ae16e1fcd15f9d.webp", "a/85320f9be1acd7ad.webp", "a/76f52066de050147.webp", "a/49b33dba81afb7a5.webp", "a/f5595bbac542ad28.webp", "a/3ab53b931eaaafa5.webp", "a/5d322c2be2d43999.webp", "a/3b9eec74cda1ecfc.webp", "a/a825f0711e771acc.webp", "a/40d51f9ba5c9914e.webp", "a/c9ad08d973f3bdc5.webp", "a/383a585653228216.webp", "a/7909318077e6895d.webp", "a/de3603b6a837a9af.webp", "a/0dba766b1ee8e6c1.webp", "a/3c242452b170a273.webp", "a/4b75cae5057777f0.webp", "a/0617af1017ea4616.webp", "a/96d25990b5774405.webp", "a/22994cddcb474c96.webp", "a/2722829a623d4c35.webp", "a/a1273fac8d7b1dfa.webp", "a/ebe0f885a30348f7.webp", "a/f33dff7904a347f1.webp", "a/e1c45bae555578d3.webp", "a/3909e27bb2f02ea8.webp", "a/dc812fe4c5bdbc62.webp", "a/b2e6f799464d692c.webp", "a/77d52bdbb0fd96dd.webp", "a/b4b29e669385520a.webp", "a/6915ac35135ca2c7.webp", "a/e3052c3e106fe8e0.webp", "a/20d03db18a509a4e.webp", "a/6f0511232871b84f.webp", "a/102b1a686cdf9f95.webp", "a/73a393d98c383bf4.webp", "a/6195b488f49cd58f.webp", "a/67edd8c43b0c6214.webp"];
+const NQ_SEC = [["115 年第 1 題", "題目與數據", [1, 2, 3, 4, 5, 6, 7, 8]], ["115 年第 1 題", "讀懂題目", [9, 10]], ["115 年第 1 題", "評分規準", [11, 12, 13]], ["115 年第 1 題", "解題脈絡", [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]], ["115 年第 1 題", "學生的迷思", [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]], ["115 年第 2 題", "題目與數據", [49, 50, 51, 52]], ["115 年第 2 題", "零分成因", [53, 54, 55]], ["115 年第 2 題", "評分規準", [56, 57, 58, 59]], ["115 年第 2 題", "幾何解析", [60, 61, 62, 63, 64]], ["115 年第 2 題", "學生的迷思", [65, 66, 67, 68]], ["113 年第 1 題", "餐盤題：解題思路", [69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80]], ["113 年第 2 題", "圓桌題：多種解法", [81, 82, 83, 84, 85, 86, 87, 88, 89, 90]], ["113 年第 2 題", "圓桌題：迷思與得分秘笈", [91, 92, 93, 94, 95, 96]], ["110 年", "評量理由與評分規準", [97, 98, 99, 100, 101]], ["110 年第 1 題", "碳足跡題：指引與樣卷", [102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114]], ["110 年第 2 題", "切蛋糕題：指引與樣卷", [115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127]], ["2。3 事", "評分規準與提醒", [128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139]]];
+const NQK = [...NQ_SEC.map((_,i)=>'N'+(i+1)),'R1','R2','R3','R4','R5','R6','R7'];
 function packPage(){ return {title:'帶走', items:[]}; }
 
 /* ---------- 小元件 ---------- */
@@ -973,6 +999,53 @@ const pgF = u=>[
 let BODY=[], APPX=[];
 BODY.push(...pgA(ui('開')),...pgB(ui('攻')),...pgS(ui('樣')),...pgM(ui('失')),...pgC(ui('練1')),...pgT(ui('練2')),...pgG(ui('練3')),...pgH(ui('練4')),...pgF(ui('問')),...pgZ(ui('收')));
 
+/* ---------- 改編練習題（情境與數據都是自編；收起的牌） ---------- */
+const svgF=(w,h,b)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" font-family="PingFang TC,Noto Sans TC,sans-serif" font-size="15" fill="#1c2130">${b}</svg>`;
+const FIGS=(()=>{
+  const L=(a,b,c,d,x)=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="#1c2130" stroke-width="2" ${x||''}/>`, T=(x,y,t,o)=>`<text x="${x}" y="${y}" text-anchor="middle" ${o||''}>${t}</text>`, D='stroke-dasharray="5 4"';
+  const arc=(k,c)=>{ const r=Math.sqrt(2*k); let p=''; for(let i=0;i<=40;i++){ const x=-r+2*r*i/40, y=k-x*x/2; p+=(i?'L':'M')+(210+x*40).toFixed(1)+' '+(200-y*20).toFixed(1); } return `<path d="${p}" fill="none" stroke="${c}" stroke-width="3"/>`; };
+  const R1=svgF(420,235,L(20,200,400,200)+L(210,15,210,200,D)+arc(2,'#15803d')+arc(4.5,'#2f7fd1')+arc(8,'#b4532f')+T(298,220,'A')+T(332,220,'B')+T(372,220,'C')+T(222,158,'D')+T(222,107,'E')+T(222,36,'F')+T(200,220,'O'));
+  const cell=(r,c,t,f)=>`<rect x="${20+c*54}" y="${14+r*34}" width="54" height="34" fill="${f||'#fff'}" stroke="#9aa5b1"/>`+(t?T(47+c*54,36+r*34,t):'');
+  let g=''; for(let r=0;r<4;r++) for(let c=0;c<7;c++){ const j=r<2&&c>=4&&c<=5, y=r>1&&c>=1&&c<=2; g+=cell(r,c,r===0&&c===4?'<tspan font-style="italic">a</tspan>':'',j?'#f6d9b8':y?'#cfe3f7':''); }
+  const R2=svgF(420,170,g+T(290,82,'')+T(182,168,'')).replace('</svg>',`<text x="290" y="70" text-anchor="middle" font-weight="700" fill="#a5520b">甲區</text><text x="128" y="138" text-anchor="middle" font-weight="700" fill="#1d4ed8">乙區</text></svg>`);
+  const R3=svgF(420,240,`<rect x="30" y="20" width="360" height="190" fill="#fff" stroke="#1c2130" stroke-width="2.5"/>`+L(30,129,150,210,'style="stroke:#d43c3c"')+L(150,210,390,48,'style="stroke:#d43c3c"')+`<circle cx="30" cy="129" r="5" fill="#d43c3c"/><circle cx="390" cy="48" r="5" fill="#d43c3c"/>`+T(16,134,'P')+T(150,230,'M')+T(404,53,'Q')+T(90,230,'4 公尺')+T(270,230,'8 公尺')+`<text x="38" y="180">3 公尺</text>`);
+  const s=13, X=x=>40+x*s, Y=y=>8+y*s, C=(x,y,r,f)=>`<circle cx="${X(x)}" cy="${Y(y)}" r="${r*s}" fill="${f}" stroke="#1c2130" stroke-width="2"/><circle cx="${X(x)}" cy="${Y(y)}" r="3"/>`;
+  const R5=svgF(400,270,C(9,9,9,'#f6e3da')+C(21,4,4,'#e2ebf7')+C(21,14,4,'#e2ebf7')+L(X(0),Y(0),X(25.5),Y(0))+L(X(0),Y(18),X(25.5),Y(18))+L(X(0),Y(0),X(0),Y(18))+T(X(9),Y(9)+22,'大盤')+T(X(21),Y(4)+22,'小盤')+T(X(21),Y(14)+22,'小盤')+T(18,Y(9),'18')+T(X(13),Y(18)+20,'示意圖，單位：公分'));
+  const P=a=>[130+105*Math.cos(a*Math.PI/180),125-105*Math.sin(a*Math.PI/180)].map(v=>v.toFixed(1)).join(' ');
+  const R6=svgF(260,250,`<circle cx="130" cy="125" r="105" fill="none" stroke="#9aa5b1" stroke-width="1.5" ${D}/><path d="M${P(120)} A105 105 0 0 0 ${P(180)} L${P(240)} A105 105 0 0 0 ${P(300)} L${P(0)} A105 105 0 0 0 ${P(60)} Z" fill="#f6e3da" stroke="#1c2130" stroke-width="2.5"/><circle cx="130" cy="125" r="3"/>`+T(143,130,'O'));
+  return {R1,R2,R3,R5,R6}; })();
+const AFIG=(k,h)=>RAW(`<div class="qfig" style="flex:none;background:#fff;border-radius:.4em;padding:.3em;text-align:center">${FIGS[k].replace('<svg ',`<svg style="height:calc(var(--ph) * ${h||.3});width:auto;max-width:100%;display:inline-block" `)}</div>`);
+const QB=t=>RAW(`<div class="qbox">${t}</div>`);
+const FR=(a,b)=>`<span style="white-space:nowrap">${a}/${b}</span>`;
+const NSELF=N('自編題；給分參考依會考公告的評分規準擬定，不是官方評分。');
+const LV123=(a,b,c)=>TB(['級分','作答'],[[LVTAG(1),a],[LVTAG(2),b],[LVTAG(3),c]]);
+const I=t=>`<i>${t}</i>`;
+const ADAPT=[
+ ['拱形燈飾','二次函數',u=>[
+  ASK(tx(u,'拱形燈飾',[AFIG('R1',.3),QB(`校慶舞臺有三道拱形燈飾。以舞臺中央 O 為原點，地面為 ${I('x')} 軸，1 單位代表 1 公尺，由內到外三道的形狀分別是 <span style="white-space:nowrap">${I('y')}＝－½${I('x')}²＋2</span>、<span style="white-space:nowrap">${I('y')}＝－½${I('x')}²＋${I('k')}</span>、<span style="white-space:nowrap">${I('y')}＝－½${I('x')}²＋8</span>，其中 2＜${I('k')}＜8。右側的落地點依序是 A、B、C，最高點依序是 D、E、F，且 B 是 ${OV('AC')} 的中點。<div>(1) A 點的 ${I('x')} 坐標是多少？</div><div>(2) E 是不是 ${OV('DF')} 的中點？請說明理由。</div>`)])),
+  REV(tx(u,'拱形燈飾：對照級分',[LV123(`(1) －½${I('x')}²＋2＝0，${I('x')}²＝4，取正的，${I('x')}＝2`,`C 的 ${I('x')} 坐標是 4，所以 B 是 (2＋4)÷2＝3，但沒有求出 ${I('k')} 或沒有比較高度`,`代入 ${I('x')}＝3：－½×9＋${I('k')}＝0，${I('k')}＝4.5<br>${OV('DF')} 中點的高度是 (2＋8)÷2＝5，4.5≠5<br>答：E 不是 ${OV('DF')} 的中點`),W('<b>追問：「落地點是中點，最高點也一定是中點嗎？」</b>'),NSELF]),'揭曉：拱形燈飾','剛才想：落地點是中點，最高點也是嗎？')]],
+ ['劇場座位','用符號表示規律',u=>[
+  ASK(tx(u,'劇場座位',[AFIG('R2',.24),QB(`劇場每排有 14 個座位，座位號碼從第一排最左邊開始，由左到右、由前到後連續編號。圖中只畫出一部分的座位：甲區有 4 個座位，左上角的號碼是 ${I('a')}；乙區也有 4 個座位，左上角那一格在 ${I('a')} 的後面 2 排、左邊 3 格。<div>(1) 用 ${I('a')} 表示甲區另外三個座位的號碼。</div><div>(2) 甲區 4 個號碼的和是 250，乙區 4 個號碼的和是多少？</div>`)])),
+  REV(tx(u,'劇場座位：對照級分',[LV123(`(1) ${I('a')}＋1、${I('a')}＋14、${I('a')}＋15`,`4${I('a')}＋30＝250，${I('a')}＝55，但乙區的位置寫錯或沒有算到最後`,`乙區左上角是 ${I('a')}＋28－3＝${I('a')}＋25＝80<br>80＋81＋94＋95＝350<br>答：乙區號碼的和是 350`),W('<b>另一種做法：</b>乙區每個號碼都比甲區對應的號碼多 25，250＋25×4＝350。'),NSELF]),'揭曉：劇場座位','剛才想：後面一排的號碼，差多少？')]],
+ ['雷射反射','相似三角形',u=>[
+  ASK(tx(u,'雷射反射',[AFIG('R3',.3),QB(`密室的側面是長方形，左右兩面牆相距 12 公尺、高 7 公尺。雷射從左牆上離地 3 公尺的 P 點射出，照到地面鏡子上的 M 點，反射後照到右牆上的 Q 點。M 離左牆 4 公尺、離右牆 8 公尺，且入射光、反射光和地面的夾角相等。<div>(1) Q 點離地面多少公尺？</div><div>(2) 光線從 P 經過 M 到 Q 的總長不超過 16 公尺，機關才會打開。機關會打開嗎？請說明理由。</div>`)])),
+  REV(tx(u,'雷射反射：對照級分',[LV123('(1) 兩個直角三角形有一組夾角相等，所以相似；3：4＝高度：8，高度是 6 公尺',`求出 ${OV('PM')}＝5 或 ${OV('MQ')}＝10，但總長算錯或沒有和 16 比較`,`${OV('PM')}＝√(3²＋4²)＝5，${OV('MQ')}＝√(6²＋8²)＝10<br>總長 5＋10＝15，15＜16<br>答：機關會打開`),W('<b>追問：「你怎麼知道這兩個三角形相似？」</b>'),NSELF]),'揭曉：雷射反射','剛才想：圖上哪兩個三角形相似？')]],
+ ['倉庫貨架','兩個上限',u=>[
+  ASK(tx(u,'倉庫貨架',[QB(`倉庫擺放貨架時，要同時符合兩個規定：<table class="tbl" style="margin:.5em auto;width:auto"><tr><th>名稱</th><th>算法</th><th>規定</th></tr><tr><td style="white-space:nowrap">占地率</td><td>貨架占地總面積÷倉庫面積</td><td style="white-space:nowrap">不超過 45%</td></tr><tr><td style="white-space:nowrap">儲存率</td><td>所有貨架每一層面積的總和÷倉庫面積</td><td style="white-space:nowrap">不超過 200%</td></tr></table>某倉庫的面積是 800 平方公尺，沒有擺貨架的地方當走道。<div>(1) 走道至少要有多少平方公尺？</div><div>(2) 每座貨架占地 12 平方公尺，有 5 層，每一層的面積都和占地面積相同。最多可以擺幾座？</div>`)])),
+  REV(tx(u,'倉庫貨架：對照級分',[LV123('(1) 800×(1－45%)＝440（平方公尺）','只檢查占地率：12'+I('n')+'≤360，'+I('n')+'≤30，答 30 座；沒有檢查儲存率','占地率：'+I('n')+'≤30<br>儲存率：5×12×'+I('n')+'≤800×200%＝1600，'+I('n')+'≤26.6…<br>兩個都要符合，'+I('n')+' 是整數<br>答：最多 26 座'),W('<b>追問：「30 座的時候，儲存率是多少？」</b>5×12×30÷800＝225%，超過 200%。'),NSELF]),'揭曉：倉庫貨架','剛才想：兩個規定，哪一個先碰到上限？')]],
+ ['餐盤裝盒','圓與直線的位置關係',u=>[
+  ASK(tx(u,'餐盤裝盒',[AFIG('R5',.3),QB(`長方形淺盒的內部長 24 公分、寬 18 公分。想把一個半徑 9 公分的大圓盤和兩個半徑 4 公分的小圓盤平放進去，不能重疊。擺法如圖：大盤碰到盒子左邊和上下兩邊；兩個小盤都碰到大盤，並分別碰到盒子的上邊和下邊。<div>(1) 大盤和一個小盤的圓心相距多少公分？</div><div>(2) 盒子的長度夠不夠用這種擺法裝進三個圓盤？請說明理由。</div>`)])),
+  REV(tx(u,'餐盤裝盒：對照級分',[LV123('(1) 兩圓外切，9＋4＝13（公分）','看出圓心的上下距離是 9－4＝5，但水平距離算錯或沒有求出總長','水平距離 √(13²－5²)＝12<br>需要的長度 9＋12＋4＝25，25＞24<br>答：不夠，裝不進去'),W('<b>追問：「圖看起來裝得下，為什麼還要算？」</b>'),NSELF]),'揭曉：餐盤裝盒','剛才想：三個圓盤最少需要多長的盒子？')]],
+ ['圓形紙板','弧長與弦',u=>[
+  ASK(tx(u,'圓形紙板',[AFIG('R6',.32),QB('一張圓形紙板的圓周長是 36π 公分，圓心是 O。沿著三條一樣長的直線各剪掉一塊，剩下的圖形有三段直線和三段弧，三段弧的長度都是 6π 公分。<div>(1) 原來圓形紙板的半徑是多少公分？</div><div>(2) 剩下圖形的周長是多少公分？</div>')])),
+  REV(tx(u,'圓形紙板：對照級分',[LV123('(1) 2π'+I('r')+'＝36π，'+I('r')+'＝18（公分）','算出每段弧的圓心角是 360°×'+FR('6π','36π')+'＝60°，但沒有求出直線的長度','三段直線對的圓心角各是 (360°－3×60°)÷3＝60°<br>兩條半徑夾 60°，是正三角形，每段直線長 18 公分<br>周長 3×18＋3×6π＝54＋18π<br>答：(54＋18π) 公分'),W('<b>追問：「剪掉以後，周長是變長還是變短？」</b>直線比原來的弧短，所以變短。'),NSELF]),'揭曉：圓形紙板','剛才想：直線的長度，要從哪個角找？')]],
+ ['綜合堅果','成本與列方程式',u=>[
+  ASK(tx(u,'綜合堅果',[QB('一包綜合堅果有腰果 20 公克、杏仁 80 公克。腰果每公克 0.5 元，杏仁每公克 0.4 元。後來腰果每公克漲價 20%，杏仁每公克降價 25%。<div>(1) 價格變動前，一包的成本是多少元？</div><div>(2) 價格變動後，店家希望每包一樣重 100 公克，成本也和原來一樣。腰果和杏仁各要放多少公克？</div>')])),
+  REV(tx(u,'綜合堅果：對照級分',[LV123('(1) 0.5×20＋0.4×80＝42（元）','求出新價格：腰果 0.6 元、杏仁 0.3 元，也列出關係，但只用到成本或沒有解完','設腰果 '+I('x')+' 公克，杏仁 (100－'+I('x')+') 公克<br>0.6'+I('x')+'＋0.3(100－'+I('x')+')＝42，'+I('x')+'＝40<br>檢查：0.6×40＋0.3×60＝42<br>答：腰果 40 公克，杏仁 60 公克'),W('<b>追問：「一樣重，這個條件你寫在哪裡？」</b>'),NSELF]),'揭曉：綜合堅果','剛才想：兩個「一樣」，各是什麼一樣？')]]
+];
+BODY.push(...NQ_SEC.flatMap(([q,n,l],i)=>{ const u=ui('N'+(i+1)); return l.map((k,j)=>({k:'slide',u,title:q+'・'+n+' '+(j+1),src:k})); }));
+ADAPT.forEach((a,i)=>BODY.push(...a[2](ui('R'+(i+1)))));
+
 const TN = {
  '樣卷 A：你給幾級分？':'開始互動 s1。三份樣卷的級分欄都已裁掉。',
  '樣卷 A：1 級分':'樣卷在第 16 週星期四 35 圈旁註明「剛好十五公里」，35 圈其實是 14 公里。',
@@ -1043,8 +1116,8 @@ BODY.forEach(p=>{ if(EXT_TITLES.has(p.title)) p.ext=1; });
 const UKEYS = UNITS.map(u=>u[5]);
 const MODS = {}; UKEYS.forEach(k=>MODS[k]=BODY.filter(p=>p.u!=null&&UNITS[p.u][5]===k));
 const LAYERS=[];
-const UMIN = {'開':[10,7],'攻':[25,18],'樣':[15,12],'失':[15,10],'練1':[30,20],'練2':[15,10],'練3':[12,8],'練4':[8,5],'問':[8,5],'收':[5,3],'庫':[0,0]};
-const UCOL = {'開':'#475569','攻':'#a5520b','樣':'#b4532f','失':'#7c3aed','練1':'#0f766e','練2':'#0e7490','練3':'#0369a1','練4':'#4d7c0f','問':'#475569','收':'#1d4ed8','庫':'#475569'};
+const UMIN = {'開':[10,7],'攻':[25,18],'樣':[15,12],'失':[15,10],'練1':[30,20],'練2':[15,10],'練3':[12,8],'練4':[8,5],'問':[8,5],'收':[5,3],'庫':[0,0],'N1': [5, 4], 'N2': [2, 1], 'N3': [2, 1], 'N4': [10, 7], 'N5': [11, 8], 'N6': [2, 1], 'N7': [2, 1], 'N8': [2, 1], 'N9': [3, 2], 'N10': [2, 1], 'N11': [8, 6], 'N12': [8, 6], 'N13': [5, 4], 'N14': [3, 2], 'N15': [8, 6], 'N16': [8, 6], 'N17': [8, 6], 'R1': [6, 4], 'R2': [6, 4], 'R3': [6, 4], 'R4': [6, 4], 'R5': [6, 4], 'R6': [6, 4], 'R7': [6, 4]};
+const UCOL = {'開':'#475569','攻':'#a5520b','樣':'#b4532f','失':'#7c3aed','練1':'#0f766e','練2':'#0e7490','練3':'#0369a1','練4':'#4d7c0f','問':'#475569','收':'#1d4ed8','庫':'#475569','N1': '#1d4ed8', 'N2': '#1d4ed8', 'N3': '#1d4ed8', 'N4': '#1d4ed8', 'N5': '#1d4ed8', 'N6': '#1d4ed8', 'N7': '#1d4ed8', 'N8': '#1d4ed8', 'N9': '#1d4ed8', 'N10': '#1d4ed8', 'N11': '#0e7490', 'N12': '#0e7490', 'N13': '#0e7490', 'N14': '#7c3aed', 'N15': '#7c3aed', 'N16': '#7c3aed', 'N17': '#475569', 'R1': '#0f766e', 'R2': '#0f766e', 'R3': '#0f766e', 'R4': '#0f766e', 'R5': '#0f766e', 'R6': '#0f766e', 'R7': '#0f766e'};
 const UICO = {'開':'📱','攻':'📱','樣':'📱','失':'📱','練1':'✍','練2':'✍','練3':'✍','練4':'✍','問':'','收':'📱'};
 
 const DEF_ORDER=['開','攻','樣','失','練1','練2','練3','練4','問','收'];
@@ -1085,10 +1158,10 @@ const normR = r=>{ const o=r.o.slice(), x=(r.x||[]).slice(); LAYERS.forEach(L=>{
 
 
   r.h=Array.isArray(r.h)?r.h:[];
-                                                                  NQK.forEach(L=>{ if(!o.includes(L)){ const j=o.indexOf('七'); o.splice(j<0?o.length:j,0,L); if(!x.includes(L)) x.push(L); } }); return Object.assign({},r,{o,x,h:(r.h||[]).slice(),p:(r.p&&typeof r.p==='object'&&!Array.isArray(r.p))?JSON.parse(JSON.stringify(r.p)):{}}); };
+                                                                  NQK.forEach(L=>{ if(!o.includes(L)){ const j=o.indexOf('問'); o.splice(j<0?o.length:j,0,L); if(!x.includes(L)) x.push(L); } }); return Object.assign({},r,{o,x,h:(r.h||[]).slice(),p:(r.p&&typeof r.p==='object'&&!Array.isArray(r.p))?JSON.parse(JSON.stringify(r.p)):{}}); };
 /*TRPUB0*/ window.__TRPUB = (()=>{ try{ return !!localStorage.getItem((TEACH?'trPub_':'trPubS_')+(CFG.場次代號||'')); }catch(e){ return false; } })();
 window.__trOK = k=>TEACH||!/^T[1-5]$/.test(k)||!!window.__TRPUB;
-/*ROUTE0*/const ROUTE0={"o":["開","攻","樣","失","練1","練2","練3","練4","問","收"],"x":[],"c":0,"h":[],"p":{}};/*ROUTE0*/
+/*ROUTE0*/const ROUTE0={"o":["開","攻","樣","失","練1","練2","練3","練4","N1","N2","N3","N4","N5","N6","N7","N8","N9","N10","N11","N12","N13","N14","N15","N16","N17","R1","R2","R3","R4","R5","R6","R7","問","收"],"x":["N1","N2","N3","N4","N5","N6","N7","N8","N9","N10","N11","N12","N13","N14","N15","N16","N17","R1","R2","R3","R4","R5","R6","R7"],"c":0,"h":[],"p":{}};/*ROUTE0*/
 let ROUTE=normR((!TEACH&&ROUTE0&&Array.isArray(ROUTE0.o))?ROUTE0:{o:DEF_ORDER.slice(),x:[],c:0});
 try{ const r=JSON.parse(localStorage.getItem(ROUTE_KEY)||'null'); if(r&&Array.isArray(r.o)) ROUTE=normR(r); }catch(e){}
 let PAGES=[], UNIT_START=[], TOCU=[];
@@ -1798,6 +1871,7 @@ body.dk-nosel{user-select:none;-webkit-user-select:none;cursor:grabbing}
 #fxtoast button.x{background:transparent;color:var(--paper)}
 body.aud #fxd,body.aud #fxtoast{display:none}`;
 const UTH = {'開':()=>IMG.q115_1,'攻':()=>IMG.s2,'樣':()=>IMG.sA,'失':()=>IMG.q113_2,'練1':()=>IMG.ws1s1,'練2':()=>IMG.ws2s1,'練3':()=>IMG.bridge,'練4':()=>IMG.ws4s1};
+NQ_SEC.forEach((x,i)=>{ UTH['N'+(i+1)]=()=>NQ[x[2][0]-1]; }); Object.keys(FIGS).forEach(k=>{ UTH[k]=()=>'data:image/svg+xml,'+encodeURIComponent(FIGS[k]); });
 
 const UGL = {'包':'🧳','序':'📣','一':'📈','七':'📈','八':'🎒'};
 const FIXQ = {22:'序',14:'三',17:'三',16:'四',20:'四',7:'四'};
@@ -2141,7 +2215,7 @@ setTimeout(()=>{
 const SECRET_HTML='';
 
 /* ---------- 非選圖卡：115 會考非選擇題簡報（作者自製），隨時叫出 ---------- */
-const NQV_SEC = [];
+const NQV_SEC = NQ_SEC;
 const NQ_CSS = `
 #nqv{position:fixed;inset:0;z-index:88;background:rgba(14,16,23,.97);display:flex;flex-direction:column;color:#eef;font-size:14px}
 #nqv[hidden]{display:none}
@@ -2171,7 +2245,7 @@ function nqRender(){
   const L=nqList(), sec=NQV_SEC[NQ_S];
   let tabs='', last='';
   NQV_SEC.forEach((x,k)=>{ if(x[0]!==last){ tabs+=`<span class="q">${x[0]}</span>`; last=x[0]; } tabs+=`<button data-nqs="${k}" class="${k===NQ_S?'on':''}">${x[1]}</button>`; });
-  const head=`<div class="nq-h"><b>📝 非選圖卡・115 會考非選擇題</b>${NQ_I>=0?'<button data-nq="grid">▦ 縮圖</button>':''}<button data-nq="x">✕ 關閉（Esc）</button></div><div class="nq-tabs">${tabs}</div>`;
+  const head=`<div class="nq-h"><b>📝 非選圖卡</b>${NQ_I>=0?'<button data-nq="grid">▦ 縮圖</button>':''}<button data-nq="x">✕ 關閉（Esc）</button></div><div class="nq-tabs">${tabs}</div>`;
   if(NQ_I<0) v.innerHTML=head+`<div class="nq-grid">${L.map((n,i)=>`<img src="${NQ[n-1]}" data-nqi="${i}" alt="第 ${n} 張" loading="lazy">`).join('')}</div>`;
   else v.innerHTML=head+`<div class="nq-big"><button class="ar" data-nq="prev">‹</button><img src="${NQ[L[NQ_I]-1]}" alt=""><button class="ar" data-nq="next">›</button></div><div class="nq-cap">${sec[0]}・${sec[1]}　${NQ_I+1} / ${L.length}　← → 換張</div>`;
   nqCast();
