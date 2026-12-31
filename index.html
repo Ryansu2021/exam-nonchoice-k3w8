@@ -599,7 +599,7 @@ html body .cov0 h1{font-size:min(4.6em,9.6cqw)}
 @container (orientation: landscape) and (max-aspect-ratio: 1.5){html body .cov0-art{top:39%;bottom:auto;right:3%;width:46%;height:40%}}   /* 11/24 A4 PDF 封面：圖表避開主標 */
 @container (orientation: portrait){html body .cov0-art{top:43%;bottom:auto;right:4%;width:60%;height:24%}}
 html body .pg:not(.wide) .gbar{font-size:12px;right:8px}html body .pg:not(.wide) .gw{font-size:13px}.wsp{display:flex;gap:calc(var(--ph)*.03);justify-content:center;flex:none;width:100%}.wsp .shot{flex:none;min-width:0;max-width:47%}.wsp img{display:block;height:calc(var(--ph)*.62)!important;max-height:none!important;width:auto!important;max-width:100%;object-fit:contain;background:#fff}.wsp.n3 .shot{max-width:31.5%}.pg:not(.wide) .wsp img{height:auto!important}html body .pg.wide .qbig .shot:is([data-z="sA"],[data-z="sB"],[data-z="sC"],[data-z="q115_2"],[data-z="q113_2"]) img{max-height:calc(var(--ph)*.56)!important}html body .pg.wide .sl-one .wsp img{max-height:none!important}html body .pg.wide .qbig .shot[data-z="s2"] img{max-height:calc(var(--ph)*.56)!important}html body .pg.glk .dlrow{visibility:hidden}.sst .tx b{white-space:nowrap}.dlrow{display:flex;gap:.8em;justify-content:center;flex:none;position:relative;z-index:9}.dlb{display:inline-block;background:var(--accent);color:#fff!important;font-weight:900;text-decoration:none;border-radius:99px;padding:.35em 1.2em;font-size:calc(var(--ph)*.026);white-space:nowrap}.dlb:hover{filter:brightness(1.1)}
-</style>
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;font-size:.82em;margin:0 .14em;white-space:nowrap}.fr i,.rt i{font-style:normal}.fr i{padding:0 .22em}.fr i:first-child{border-bottom:.075em solid currentColor}.rt{display:inline-flex;align-items:stretch;white-space:nowrap;line-height:1;vertical-align:-.1em;margin:0 .06em}.rt svg{width:.5em;height:auto;overflow:visible;flex:none}.rt path{fill:none;stroke:currentColor;stroke-width:.075em;vector-effect:non-scaling-stroke}.rt i{border-top:.075em solid currentColor;padding:.06em .08em 0 .04em}.rt i em,.fr i em{font-style:italic}html body .pg .sl-open>.sl-r .op-name,html body .pg .sl-head:has(>.op-no[data-sec]) .op-name{color:#fff!important}</style>
 </head><body><header class="top">
   <div class="brand">會考非選研習<b>分享版</b></div>
   <div class="chap" id="chap"></div>
@@ -651,7 +651,7 @@ const AFTER=false;
 const CFG={"場次代號": "非選擇題研習_v2", "學員網址": "https://ryansu2021.github.io/exam-nonchoice-k3w8/", "課後網址": "", "研習名稱": "備戰會考非選擇題：從 0 級分走到 3 級分", "主標": "備戰會考非選擇題", "副標": "從 0 級分走到 3 級分", "簡稱": "會考非選研習", "對象": "國中數學教師", "日期": "", "地點": "", "講師": "蘇恭弘・數學王子", "主辦": "臺南市新課綱創思與教學研發中心", "互動網址": "https://script.google.com/macros/s/AKfycbywM_mnROnKxYB7pGfNTJBBYoEDJ5VvGZ8Jys7v-75I5b9oa4qHb1r7qLJzj7ulXz6m7A/exec", "_母版版本": "v1.6（2026-10-26）・會考分析版"};
 const ED_SRC = TEACH ? document.documentElement.outerHTML : '';   /* 講師版：下載分享版／課後版用 */
 /* ================= 內容（臺南市全市版・會考分析研習） ================= */
-const IMG = {"q115_1": "a/b540680e93cb9a7c.webp", "s2": "a/f8aafe4916177e69.webp", "ws1s1": "a/c903ba7c89525c29.webp", "ws1s2": "a/c88e91cc1972961d.webp", "sA": "a/a6a9b14fb41a71f0.webp", "sB": "a/aa4c0902f7394def.webp", "sC": "a/19625d0a5bb66b4b.webp", "q111_2": "a/fa8d396dfa1751b5.webp", "q115_2": "a/38528cd11a24654c.webp", "q113_2": "a/1ff4a6f04049d186.webp", "bridge": "a/7b97f7da5aaa18ff.webp", "ws2s1": "a/12d220b3d3ca0c78.webp", "ws2s2": "a/50dd2c4fc8ff47d9.webp", "ws2s3": "a/88d5947eb2b671a9.webp", "ws3s1": "a/fb1079120c15ad05.webp", "ws3s2": "a/d60af62377aa7228.webp", "ws4s1": "a/974b68bd0e60362a.webp", "ws4s2": "a/917e016e5186e933.webp"};
+const IMG = {"q115_1": "a/b540680e93cb9a7c.webp", "s2": "a/f8aafe4916177e69.webp", "ws1s1": "a/c903ba7c89525c29.webp", "ws1s2": "a/c88e91cc1972961d.webp", "sA": "a/a6a9b14fb41a71f0.webp", "sB": "a/aa4c0902f7394def.webp", "sC": "a/19625d0a5bb66b4b.webp", "q111_2": "a/fa8d396dfa1751b5.webp", "q115_2": "a/38528cd11a24654c.webp", "q113_2": "a/1ff4a6f04049d186.webp", "bridge": "a/7b97f7da5aaa18ff.webp", "ws2s1": "a/12d220b3d3ca0c78.webp", "ws2s2": "a/50dd2c4fc8ff47d9.webp", "ws2s3": "a/88d5947eb2b671a9.webp", "ws3s1": "a/fb1079120c15ad05.webp", "ws3s2": "a/d60af62377aa7228.webp", "ws4s1": "a/974b68bd0e60362a.webp", "ws4s2": "a/917e016e5186e933.webp", "mkA": "a/8aa192a0aa5d03ba.webp", "mkC": "a/9577317fef2ed010.webp", "mkG": "a/33d94a80e8540040.webp"};
 const DOC = {"ws1s": "a/de70d26c998a026d.pdf", "ws2s": "a/f4679458248f6a63.pdf", "ws3s": "a/01841597d26edb86.pdf", "ws4s": "a/38285571d6cfd7ea.pdf"};
 const C = {indigo:'var(--c-indigo)', red:'var(--c-red)', orange:'var(--c-orange)', green:'var(--c-green)'};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -695,7 +695,8 @@ const UNITS = [
  ['學習單 2','表格法','約 15 分','','兩個條件，畫成表格','練2'],
  ['學習單 3','幾何題','約 12 分','','標條件、求角、求邊','練3'],
  ['學習單 4','綜合練習','約 8 分','','兩題會考題，自己寫','練4'],
- ['評分問答','老師常問的問題','約 8 分','三、評分問答','用公告的指引回答','問'],
+ /*模考_S*/['模考題','答案要說完整','約 15 分','三、模考題','兩題模考非選題','模'],/*模考_E*/
+ ['評分問答','老師常問的問題','約 8 分','四、評分問答','用公告的指引回答','問'],
  ['收尾','回到班上','約 5 分｜操作 1′','收尾','先試一題','收'],
  ['115 非選1','題目與數據','圖卡 8 張','非選圖卡（可加入）','115 年第 1 題・8 張','N1'],
  ['115 非選1','讀懂題目','圖卡 2 張','','115 年第 1 題・2 張','N2'],
@@ -734,6 +735,7 @@ let SCHED_T = TB(['時間','段落','活動','操作'],[
  ['約 15 分','學習單 2','表格法：獨木舟題示範、怎麼帶',''],
  ['約 12 分','學習單 3','斜張橋題、怎麼帶',''],
  ['約 8 分','學習單 4','兩題會考題，當回家作業',''],
+ /*模考_S*/['約 15 分','模考題','衛生紙比價、甜點競賽：說明「只有這些答案」',''],/*模考_E*/
  ['約 8 分','評分問答','老師常問的問題',''],
  ['約 5 分','收尾','選一個目標，先試一題','1′']]);
 
@@ -849,9 +851,9 @@ const pgC = u=>[
    DL([['ws1s','學習單1_從1級分到3級分_學生版.pdf','下載學生版 PDF']])]),
  ASK(tx(u,'老師先當學生：抽水機題',[PUMP,STEPS(['自己寫 5 分鐘，寫出完整過程','想一想：你的學生會卡在哪一步？']),ACTN],'操作｜動筆 5′＋手機 2′'),{acts:[ACT.stuck]}),
  REV(tx(u,'抽水機題：對照級分',[TB(['級分','作答'],[
-    [LVTAG(1),'(1) 40 分鐘＝<span style="white-space:nowrap">40/60 小時</span>，3600÷(40/60)＝5400<br>答：每小時 5400 公升'],
+    [LVTAG(1),'(1) 40 分鐘＝<span style="white-space:nowrap"><span class="fr"><i>40</i><i>60</i></span> 小時</span>，3600÷<span class="fr"><i>40</i><i>60</i></span>＝5400<br>答：每小時 5400 公升'],
     [LVTAG(2),'(2) 4000 元 → 超過 6000 但未超過 9000 公升<br>時間最少就是抽得最快，用每小時 9000 公升列式，但沒有算到最後'],
-    [LVTAG(3),'設花費 <i>x</i> 分鐘：3600÷(<i>x</i>/60)≤9000，<i>x</i>≥24<br>檢查：<i>x</i>＝24 時，每小時剛好 9000 公升，費用 4000 元<br>答：最少花了 24 分鐘']]),
+    [LVTAG(3),'設花費 <i>x</i> 分鐘：3600÷<span class="fr"><i><em>x</em></i><i>60</i></span>≤9000，<i>x</i>≥24<br>檢查：<i>x</i>＝24 時，每小時剛好 9000 公升，費用 4000 元<br>答：最少花了 24 分鐘']]),
    N('抽水機題是自編題；給分參考依會考公告的評分規準擬定，不是官方評分。')]),
    '揭曉：抽水機題的作答與級分','剛才想：學生最可能卡在哪一步？',{acts:[ACT.stuck]}),
  tx(u,'聽到學生這樣說，就這樣問',[TB(['學生可能寫','老師追問'],[
@@ -889,7 +891,7 @@ const pgS = u=>[
    W('追問學生：「19 和 9 是怎麼找到的？還有別組嗎？」'),N('級分與理由依 111 年公告樣卷說明。')]),'揭曉：樣卷 B','剛才猜：答案全對的樣卷 B，給幾級分？',{acts:[ACT.s2]}),
  VOTEP(u,'C','q115_2','115 會考非選第 2 題','sC',ACT.s3),
  REV(tx(u,'樣卷 C：3 級分',[QSHOT('sC',.6,'公告樣卷（作答部分）'),
-   W('2(60√3＋15) 應為 120√3＋30，他寫成 120√3＋20。官方<b>視為不影響解題過程的瑕疵</b>。'),
+   W('2(60<span class="rt"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5 L2.6 11 L5.6 18.8 L9.6 .8 H10"/></svg><i>3</i></span>＋15) 應為 120<span class="rt"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5 L2.6 11 L5.6 18.8 L9.6 .8 H10"/></svg><i>3</i></span>＋30，他寫成 120<span class="rt"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5 L2.6 11 L5.6 18.8 L9.6 .8 H10"/></svg><i>3</i></span>＋20。官方<b>視為不影響解題過程的瑕疵</b>。'),
    W('推理完整、每一步都看得到，最後一步的小錯仍可能拿 3 級分。'),N('級分與理由依 115 年公告樣卷說明。')]),'揭曉：樣卷 C','剛才猜：最後答案算錯的樣卷 C，給幾級分？',{acts:[ACT.s3]}),
  tx(u,'三份樣卷告訴我們的事',[TB(['卷','看起來','官方級分','關鍵差別'],[
     ['A','寫滿一整頁',LVTAG(1),'數算錯誤影響了推論'],
@@ -918,10 +920,10 @@ const pgM = u=>[
    W('<b>「斜的比較長」</b>→ 哪兩段長度？用什麼性質比？'),
    W('<b>「都是 2 張桌子，一樣長」</b>→ 最遠的兩點，位置一樣嗎？'),
    W('<b>算出長度，沒說直角</b>→ 為什麼可以用畢氏定理？'),
-   N('參考：<span style="white-space:nowrap">AB＝160</span>；G 到圓心 50、半徑 80，<span style="white-space:nowrap">CD＝2√(80²＋50²)≈188.7</span>，所以 CD 較長。')])
+   N('參考：<span style="white-space:nowrap">AB＝160</span>；G 到圓心 50、半徑 80，<span style="white-space:nowrap">CD＝2<span class="rt"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5 L2.6 11 L5.6 18.8 L9.6 .8 H10"/></svg><i>80²＋50²</i></span>≈188.7</span>，所以 CD 較長。')])
 ];
 /* ---------- 學習單 2：表格法 ---------- */
-const CANOE = RAW(`<div class="qbox"><div>某班舉辦班遊划獨木舟，其中有一半的同學會游泳，另一半的同學不會游泳。已知當天只有會游泳的同學可以划獨木舟，有划獨木舟的人數是沒有划獨木舟的人數的 <span style="white-space:nowrap">3/5</span>，且會游泳但沒有划獨木舟的同學有 4 位，試求本次班遊有划獨木舟的人數為多少？</div></div>`);
+const CANOE = RAW(`<div class="qbox"><div>某班舉辦班遊划獨木舟，其中有一半的同學會游泳，另一半的同學不會游泳。已知當天只有會游泳的同學可以划獨木舟，有划獨木舟的人數是沒有划獨木舟的人數的 <span style="white-space:nowrap"><span class="fr"><i>3</i><i>5</i></span></span>，且會游泳但沒有划獨木舟的同學有 4 位，試求本次班遊有划獨木舟的人數為多少？</div></div>`);
 const WSOPEN = (k,n,t)=>DL([[k,n,t]]);
 const pgT = u=>[
  op(u,'兩個條件交叉，就畫成表格。',[TB(['學習單','內容'],[
@@ -932,8 +934,8 @@ const pgT = u=>[
  tx(u,'學習單 2：學生版',[WSPIC([['ws2s1','學生版第 1 頁'],['ws2s2','學生版第 2 頁'],['ws2s3','學生版第 3 頁']]),N('三頁 A4。點圖可以放大。'),WSOPEN('ws2s','學習單2_表格法_學生版.pdf','下載學生版 PDF')]),
  ASK(tx(u,'示範題：表格的列和行放什麼？',[CANOE,STEPS(['題目在說哪兩件事？','每件事分成哪兩類？','哪兩個合計會相等？'])])),
  REV(tx(u,'獨木舟題：用表格找到等式',[W('設沒有划獨木舟的有 <i>x</i> 人：'),TB(['','有划','沒有划','合計'],[
-    ['會游泳','<span style="white-space:nowrap">3/5 <i>x</i></span>','4','<span style="white-space:nowrap">3/5 <i>x</i>＋4</span>'],['不會游泳','0','<span style="white-space:nowrap"><i>x</i>－4</span>','<span style="white-space:nowrap"><i>x</i>－4</span>']]),
-   W('會游泳＝不會游泳：<span style="white-space:nowrap">3/5 <i>x</i>＋4＝<i>x</i>－4</span>，<i>x</i>＝20，有划 12 人。'),
+    ['會游泳','<span style="white-space:nowrap"><span class="fr"><i>3</i><i>5</i></span> <i>x</i></span>','4','<span style="white-space:nowrap"><span class="fr"><i>3</i><i>5</i></span> <i>x</i>＋4</span>'],['不會游泳','0','<span style="white-space:nowrap"><i>x</i>－4</span>','<span style="white-space:nowrap"><i>x</i>－4</span>']]),
+   W('會游泳＝不會游泳：<span style="white-space:nowrap"><span class="fr"><i>3</i><i>5</i></span> <i>x</i>＋4＝<i>x</i>－4</span>，<i>x</i>＝20，有划 12 人。'),
    W('檢查：會游泳 12＋4＝16 人，不會游泳 20－4＝16 人，相等。<b>答：有划獨木舟的有 12 人。</b>')]),'揭曉：獨木舟題的表格','剛才想：表格的列和行放什麼？'),
  tx(u,'怎麼帶：提示一題比一題少',[TB(['題目','給學生什麼','老師追問'],[
     ['獨木舟題','跟著老師填','「哪一格一定是 0？為什麼？」'],
@@ -955,8 +957,8 @@ const pgG = u=>[
     ['標條件',`${OV('PS')}＝${OV('SR')}、${OV('PT')}＝${OV('TR')}，∠Q＝90°`],
     ['求角','∠PSQ＝60°；∠SPR＝∠R，兩角和是 60°，所以 ∠R＝30°'],
     ['找特殊三角形',`T 是等腰三角形底邊的中點，所以 ${OV('ST')}⊥${OV('PR')}；△STR 是 30°-60°-90°`],
-    ['求邊',`設 ${OV('QS')}＝<i>a</i>，${OV('SR')}＝${OV('PS')}＝2<i>a</i>，3<i>a</i>＝72，<i>a</i>＝24；${OV('ST')}＝24，${OV('TR')}＝24√3`]]),
-   W(`<b>答：∠R＝30°；${OV('PR')}＝48√3 公尺，${OV('ST')}＝24 公尺。</b>`),N('斜張橋題是自編題。')]),'揭曉：斜張橋題','剛才想：圖上可以標出哪些條件？'),
+    ['求邊',`設 ${OV('QS')}＝<i>a</i>，${OV('SR')}＝${OV('PS')}＝2<i>a</i>，3<i>a</i>＝72，<i>a</i>＝24；${OV('ST')}＝24，${OV('TR')}＝24<span class="rt"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5 L2.6 11 L5.6 18.8 L9.6 .8 H10"/></svg><i>3</i></span>`]]),
+   W(`<b>答：∠R＝30°；${OV('PR')}＝48<span class="rt"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5 L2.6 11 L5.6 18.8 L9.6 .8 H10"/></svg><i>3</i></span> 公尺，${OV('ST')}＝24 公尺。</b>`),N('斜張橋題是自編題。')]),'揭曉：斜張橋題','剛才想：圖上可以標出哪些條件？'),
  tx(u,'怎麼帶：卡在哪一步，就問哪一步',[TB(['卡在','老師追問'],[
     ['不知道從哪裡開始','「哪兩段一樣長？先在圖上做記號。」'],
     ['算不出 ∠R','「∠PSQ 是哪個三角形的外角？」'],
@@ -974,7 +976,7 @@ const pgH = u=>[
  REV(tx(u,'兩題對照：1 級分和 3 級分差在哪',[TB(['','撲克牌題','民調題'],[
     [LVTAG(1),'(1) 牌值 11－4＝7','(1) 20%÷40%＝0.5'],
     [LVTAG(2),'寫出 19 與 9，也推導機率，但沒說明為什麼只有這一組；或說明完整，但機率算錯','列出關係，但常數寫錯或沒有解完'],
-    [LVTAG(3),'<i>x</i>＋<i>y</i>＝28、<i>x</i>－<i>y</i>＝10，得 19、9；大牌剩 11 張，機率 11/24','<i>x</i>＋<i>y</i>＝48、<i>x</i>＋0.5<i>y</i>＝33，得 18%、30%']]),
+    [LVTAG(3),'<i>x</i>＋<i>y</i>＝28、<i>x</i>－<i>y</i>＝10，得 19、9；大牌剩 11 張，機率 <span class="fr"><i>11</i><i>24</i></span>','<i>x</i>＋<i>y</i>＝48、<i>x</i>＋0.5<i>y</i>＝33，得 18%、30%']]),
    W('民調題全國基礎組 78.8% 停在 1 級分。<b>追問：「總計那一列，告訴你什麼？」</b>'),N('依公告評分指引與 114 年會考試題分析整理。')]),'揭曉：兩題的級分對照',null),
  REV(tx(u,'學習單 4：教師版',[N('這一頁看講師投影。公開網站不放教師版。')]),'學習單 4：教師版',null)
 ];
@@ -995,8 +997,89 @@ const pgF = u=>[
     '<b>不要在答案卷上做記號或寫出姓名。</b>依試場規則，可能不計級分']),
    N('違規處理以當年簡章與試場規則為準。')])
 ];
+/*模考_S*/
+/* ---------- 模考兩題（翰林 115 模考非選第 1、2 題）：研習版 a='t'、學生分享版 a='s' 共用。1/4 研習後從公開網站下架 ---------- */
+const mFR = (a,b)=>`<span class="fr"><i>${a}</i><i>${b}</i></span>`;
+const mNB = t=>`<span style="white-space:nowrap">${t}</span>`;
+const mE = mFR('<em>x</em>－2','5');
+const mSRC = N('題目出處：翰林 115 學年度國中教育會考模擬測驗　數學 1–4 冊　非選擇題。');
+const mGD = N('依據：翰林模考評分指引與樣卷說明。「不到 3 級分」是依 3 級分敘述推論，指引沒有明列。');
+const pgMock = (u,a)=>{ const t=a==='t'; return [
+ op(u,'答案找到了，還要說明「只有這些」。',[TB(['題目','要找什麼','再問自己'],[
+    ['衛生紙比價','所有可能的原價','怎麼知道<b>沒有漏掉</b>？'],
+    ['甜點競賽','選手的人數','怎麼知道<b>只有這個答案</b>？']]),
+   W(t?'<b>教學重點：</b>學生不列不等式、不解方程式也能找到答案，但要教他把範圍寫出來。':'<b>先自己寫，再翻頁對照。</b>不一定要列不等式或解方程式，但要把範圍寫清楚。')]),
+ ...(t?[tx(u,'怎麼帶：先寫、再評、後對照',[TB(['時間','做什麼','提醒'],[
+    ['3 分','學生自己寫','不規定方法，列表、畫圖都可以'],
+    ['2 分','評一份作答','先舉手給分，再說理由'],
+    ['2 分','對照級分','問：「少了哪一句，才停在這裡？」']]),W('<b>兩題共約 15 分鐘。</b>時間不夠，只做衛生紙題。'),W('<b>適合：</b>會找答案，但過程寫不完整的學生。')])]:[]),
+ ASK(tx(u,'衛生紙比價：你會怎麼找 x？',[QSHOT('mkA',.34,'左：圖（十八）　右：圖（十九）'),
+   RAW('<div class="qbox"><div><u>小風</u>想購買 A 牌衛生紙，<u>歡樂購物</u>與<u>天天購物</u>的優惠如圖（十八）（左）與圖（十九）（右）。<div>(1) 在<u>天天購物</u>購買 2 箱，則每一抽衛生紙的平均價格為多少元？（請以科學記號表示）</div><div>(2) <u>小風</u>原本預計在<u>歡樂購物</u>購買 12 串，但須加運費，後來發現在<u>天天購物</u>購買的總花費比較便宜。若<u>歡樂購物</u>一串的原價為 <i>x</i> 元，且 <i>x</i> 為整數，則 <i>x</i> 的值可能為多少？</div></div></div>'),
+   N('題目出處：翰林 115 學年度國中教育會考模擬測驗　數學 1–4 冊　非選擇題第 1 題（題幹略有精簡）。')])),
+ REV(tx(u,'兩個條件，就是兩個界限',[TB(['題目的話','折後貨款','x 的界限'],[
+    ['天天購物較便宜',WR('加 80 元超過 1044 元，所以超過 964 元',7),'<b>下界</b> '+mNB('89.25…')],
+    ['歡樂購物須加運費','不到 1000 元','<b>上界</b> '+mNB('92.59…')]]),
+   W('12 串打 9 折：'+mNB('12×0.9×<i>x</i>＝10.8<i>x</i>')+'。所以 '+mNB('<b><i>x</i>＝90、91、92</b>')+'。'),
+   W('第 (1) 小題：'+mNB('1044÷15000＝0.0696')+'＝'+mNB('6.96×10<sup>－2</sup>')+'（元）。')]),'揭曉：衛生紙題的兩個界限','剛才想：不列不等式，可以怎麼找 x？'),
+ ASK(tx(u,'只驗算這三個數，你給幾級分？',[
+   RAW('<div class="qbox"><div>有人這樣寫第 (2) 小題（第 (1) 小題正確）：<div><i>x</i>＝90：972＋80＝1052＞1044，符合</div><div><i>x</i>＝91：982.8＋80＝1062.8＞1044，符合</div><div><i>x</i>＝92：993.6＋80＝1073.6＞1044，符合</div><div>答：<i>x</i>＝90、91、92</div></div></div>'),
+   W('答案全對，也有算式。<b>能拿 3 級分嗎？</b>'),W(t?'請老師先舉手，再說一個理由。':'先決定級分，再說一個理由。')])),
+ REV(tx(u,'少了界限，拿不到 3 級分',[TB(['第 (2) 小題的寫法','級分','差在哪裡'],[
+    [WR('只寫部分答案，例如 90、91',8),LVTAG(1),'列舉只找到一部分'],
+    [WR('只寫 <i>x</i>＞89.2…，答 90',8),LVTAG(2),'有下界，<b>沒有上界</b>'],
+    [WR('驗算 90、91、92，沒看 89、93',8),mNB('<b>不到 3 級分</b>'),'只說「這三個可以」，沒說「<b>只有這三個</b>」'],
+    [WR('寫出兩個界限，再列答案',8),LVTAG(3),'有範圍，也有所有答案']]),mGD]),'揭曉：只驗算三個數的級分','剛才猜：只驗算 90、91、92，能拿 3 級分嗎？'),
+ tx(u,'列表法：前後各多試一個',[TB(['x','折後貨款','總花費','判斷'],[
+    ['<b>89</b>','961.2','1041.2','比 1044 少，不合 <b>← 下界</b>'],
+    ['90','972','1052','符合'],['91','982.8','1062.8','符合'],['92','993.6','1073.6','符合'],
+    ['<b>93</b>','1004.4','1004.4','滿 1000 免運，不合 <b>← 上界</b>']]),
+   W('再補一句：原價越高，貨款越多，所以 89 以下、93 以上都不合。'),
+   W('<b>最後寫出範圍：'+mNB('89＜<i>x</i>＜93')+'，答：'+mNB('<i>x</i>＝90、91、92')+'。</b>')]),
+ tx(u,'不列不等式，還有三種找法',[QSHOT('mkG',.46,'總花費與界限'),TB(['方法','怎麼找界限'],[
+    ['用除法',mNB('964÷10.8＝89.25…')+'，'+mNB('1000÷10.8＝92.59…')],
+    ['用方程式','先找「剛好」：'+mNB('10.8<i>x</i>＋80＝1044')+'、'+mNB('10.8<i>x</i>＝1000')],
+    ['畫圖','要在 1044 上方，又還沒掉到免運']]),
+   W('<b>方法可以不同，兩個界限都要出現。</b>')]),
+ ASK(tx(u,'甜點競賽：選手有多少人？',[QSHOT('mkC',.36,'圖（二十）'),
+   RAW('<div class="qbox"><div><u>SWEET 甜點公司</u>舉辦世界甜點大賞競賽，競賽辦法如圖（二十）。<div>(1) 若參賽選手有 <i>x</i> 人，則評審人數為多少人？（請以 <i>x</i> 表示）</div><div>(2) 每份甜點使用 1 個免洗餐盤盛裝，但有 3 位評審自備環保盤子，不需使用免洗餐盤。若當天總共使用了 148 個免洗餐盤，則參賽選手有多少人？</div></div></div>'),
+   N('題目出處：翰林 115 學年度國中教育會考模擬測驗　數學 1–4 冊　非選擇題第 2 題（題幹略有精簡）。')])),
+ REV(tx(u,'先寫關係，再檢查所有因數',[W('評審 '+mE+' 人。<b>餐盤數＝選手人數×用餐盤的評審人數</b>：'+mNB('<i>x</i>（'+mE+'－3）＝148')+'。'),
+   TB(['用餐盤的評審','選手（5 倍多 2）','選手（148÷評審）','判斷'],[
+    ['1','22','148',mNB('不合')],['2','27','74',mNB('不合')],['<b>4</b>','<b>37</b>','<b>37</b>',mNB('<b>相同</b>')],['37','202','4',mNB('不合')],['74','387','2',mNB('不合')],['148','757','1',mNB('不合')]]),
+   W('148 的因數全部檢查過，<b>只有選手 37 人</b>符合。')]),'揭曉：甜點題的因數檢查','剛才想：選手有多少人？怎麼確定只有這個答案？'),
+ ASK(tx(u,'代入 37 剛好對，你給幾級分？',[
+   RAW('<div class="qbox"><div>有人這樣寫第 (2) 小題（第 (1) 小題正確）：<div>'+mNB('<i>x</i>·'+mFR('<em>x</em>－17','5')+'＝148')+'</div><div><i>x</i>＝37 代入，得 37×4＝148</div><div>所以選手有 37 人</div></div></div>'),
+   W('關係式對，答案也對。<b>能拿 3 級分嗎？</b>'),N('改寫自翰林模考的公告樣卷。')])),
+ REV(tx(u,'看不出 37 怎麼來，是 2 級分',[TB(['第 (2) 小題的寫法','級分','差在哪裡'],[
+    [WR('只表列選手和評審人數',8),LVTAG(1),'還沒有連到餐盤數'],
+    [WR('列出關係式，直接代入 37',8),LVTAG(2),'<b>過程過於簡略</b>，沒說 37 怎麼來'],
+    [WR('解出評審 7 人，就答選手 7 人',8),LVTAG(2),'答錯對象'],
+    [WR('列表找到 148 就停',8),mNB('<b>不到 3 級分</b>'),'沒說明<b>只有一組</b>'],
+    [WR('解得 <i>x</i>＝37 或 '+mNB('－20')+'，答 37 人',8),LVTAG(3),'兩個解都找到，再選合理的']]),mGD]),'揭曉：代入 37 的級分','剛才猜：直接代入 37，能拿 3 級分嗎？'),
+ tx(u,'列表法：還不到、剛好、超過',[TB([mNB('評審'),mNB('選手'),'用餐盤的評審','餐盤數'],[
+    ['<b>6</b>','32','3',mNB('96 <b>← 還不到</b>')],['7','37','4','<b>148，剛好</b>'],['<b>8</b>','42','5',mNB('210 <b>← 超過了</b>')]]),
+   W('再補一句：評審越多，選手和餐盤都越多，所以只有 7 位評審時剛好。<b>答：選手 37 人。</b>'),
+   STEPS(['前一個、後一個都試了嗎？','有說明再往兩邊也不合嗎？','題目問的是誰？（是選手，不是評審）'])]),
+ ...(t?[tx(u,'聽到學生這樣寫，就這樣問：模考兩題',[TB(['學生寫','老師追問'],[
+    [WR('只列 90、91、92'),'「89 呢？93 呢？你怎麼知道不用再試？」'],
+    [WR('只寫 <i>x</i>＞89.2…'),'「題目還有一句『須加運費』，它告訴你什麼？」'],
+    [WR('<i>x</i>＝37 代入剛好對'),'「你怎麼想到 37？還有別的數也可以嗎？」'],
+    [WR(mNB(mE+'－3＝148')),'「148 是評審人數，還是餐盤數？」']]),
+   W('<b>提醒：</b>指引的 3 級分寫的是「列出所有的不等式」「列出方程式」。用列表的學生，請他最後補一行範圍或關係式。')])]:[])
+];};
+const mTN = {
+ '答案找到了，還要說明「只有這些」。':'補充練習。每題約 7 分鐘：自己寫 3 分鐘，評分 2 分鐘，對照 2 分鐘。',
+ '衛生紙比價：你會怎麼找 x？':'先讓學生圈出「須加運費」和「比較便宜」，兩句話各對應一個界限。',
+ '只驗算這三個數，你給幾級分？':'這是改寫的作答，不是公告樣卷。重點是「少了什麼」，不是一定要說出確切級分。',
+ '少了界限，拿不到 3 級分':'x＞89.2…、答 90 的寫法，來自 2 分樣卷-1。x 到 97 以上時天天購物又較便宜，但歡樂購物已免運，不符合「須加運費」。',
+ '甜點競賽：選手有多少人？':'1 分樣卷-1 漏乘選手人數，寫成評審減 3 等於 148。',
+ '代入 37 剛好對，你給幾級分？':'改寫自 2 分樣卷-1，指引的理由是「解題過程過於簡略，無法顯示步驟間的合理性」。',
+ '列表法：還不到、剛好、超過':'評審 3 人以下時用不到餐盤，所以從 4 人開始試。'
+};
+/*模考_E*/
+
 let BODY=[], APPX=[];
-BODY.push(...pgA(ui('開')),...pgB(ui('攻')),...pgS(ui('樣')),...pgM(ui('失')),...pgC(ui('練1')),...pgT(ui('練2')),...pgG(ui('練3')),...pgH(ui('練4')),...pgF(ui('問')),...pgZ(ui('收')));
+BODY.push(...pgA(ui('開')),...pgB(ui('攻')),...pgS(ui('樣')),...pgM(ui('失')),...pgC(ui('練1')),...pgT(ui('練2')),...pgG(ui('練3')),...pgH(ui('練4')),/*模考_S*/...pgMock(ui('模'),'t'),/*模考_E*/...pgF(ui('問')),...pgZ(ui('收')));
 
 /* ---------- 改編練習題（情境與數據都是自編；收起的牌） ---------- */
 const svgF=(w,h,b)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" font-family="PingFang TC,Noto Sans TC,sans-serif" font-size="15" fill="#1c2130">${b}</svg>`;
@@ -1028,13 +1111,13 @@ const ADAPT=[
   REV(tx(u,'劇場座位：對照級分',[LV123(`(1) ${I('a')}＋1、${I('a')}＋14、${I('a')}＋15`,`4${I('a')}＋30＝250，${I('a')}＝55，但乙區的位置寫錯或沒有算到最後`,`乙區左上角是 ${I('a')}＋28－3＝${I('a')}＋25＝80<br>80＋81＋94＋95＝350<br>答：乙區號碼的和是 350`),W('<b>另一種做法：</b>乙區每個號碼都比甲區對應的號碼多 25，250＋25×4＝350。'),NSELF]),'揭曉：劇場座位','剛才想：後面一排的號碼，差多少？')]],
  ['雷射反射','相似三角形',u=>[
   ASK(tx(u,'雷射反射',[AFIG('R3',.3),QB(`密室的側面是長方形，左右兩面牆相距 12 公尺、高 7 公尺。雷射從左牆上離地 3 公尺的 P 點射出，照到地面鏡子上的 M 點，反射後照到右牆上的 Q 點。M 離左牆 4 公尺、離右牆 8 公尺，且入射光、反射光和地面的夾角相等。<div>(1) Q 點離地面多少公尺？</div><div>(2) 光線從 P 經過 M 到 Q 的總長不超過 16 公尺，機關才會打開。機關會打開嗎？請說明理由。</div>`)])),
-  REV(tx(u,'雷射反射：對照級分',[LV123('(1) 兩個直角三角形有一組夾角相等，所以相似；3：4＝高度：8，高度是 6 公尺',`求出 ${OV('PM')}＝5 或 ${OV('MQ')}＝10，但總長算錯或沒有和 16 比較`,`${OV('PM')}＝√(3²＋4²)＝5，${OV('MQ')}＝√(6²＋8²)＝10<br>總長 5＋10＝15，15＜16<br>答：機關會打開`),W('<b>追問：「你怎麼知道這兩個三角形相似？」</b>'),NSELF]),'揭曉：雷射反射','剛才想：圖上哪兩個三角形相似？')]],
+  REV(tx(u,'雷射反射：對照級分',[LV123('(1) 兩個直角三角形有一組夾角相等，所以相似；3：4＝高度：8，高度是 6 公尺',`求出 ${OV('PM')}＝5 或 ${OV('MQ')}＝10，但總長算錯或沒有和 16 比較`,`${OV('PM')}＝<span class="rt"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5 L2.6 11 L5.6 18.8 L9.6 .8 H10"/></svg><i>3²＋4²</i></span>＝5，${OV('MQ')}＝<span class="rt"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5 L2.6 11 L5.6 18.8 L9.6 .8 H10"/></svg><i>6²＋8²</i></span>＝10<br>總長 5＋10＝15，15＜16<br>答：機關會打開`),W('<b>追問：「你怎麼知道這兩個三角形相似？」</b>'),NSELF]),'揭曉：雷射反射','剛才想：圖上哪兩個三角形相似？')]],
  ['倉庫貨架','兩個上限',u=>[
   ASK(tx(u,'倉庫貨架',[QB(`倉庫擺放貨架時，要同時符合兩個規定：<table class="tbl" style="margin:.5em auto;width:auto"><tr><th>名稱</th><th>算法</th><th>規定</th></tr><tr><td style="white-space:nowrap">占地率</td><td>貨架占地總面積÷倉庫面積</td><td style="white-space:nowrap">不超過 45%</td></tr><tr><td style="white-space:nowrap">儲存率</td><td>所有貨架每一層面積的總和÷倉庫面積</td><td style="white-space:nowrap">不超過 200%</td></tr></table>某倉庫的面積是 800 平方公尺，沒有擺貨架的地方當走道。<div>(1) 走道至少要有多少平方公尺？</div><div>(2) 每座貨架占地 12 平方公尺，有 5 層，每一層的面積都和占地面積相同。最多可以擺幾座？</div>`)])),
   REV(tx(u,'倉庫貨架：對照級分',[LV123('(1) 800×(1－45%)＝440（平方公尺）','只檢查占地率：12'+I('n')+'≤360，'+I('n')+'≤30，答 30 座；沒有檢查儲存率','占地率：'+I('n')+'≤30<br>儲存率：5×12×'+I('n')+'≤800×200%＝1600，'+I('n')+'≤26.6…<br>兩個都要符合，'+I('n')+' 是整數<br>答：最多 26 座'),W('<b>追問：「30 座的時候，儲存率是多少？」</b>5×12×30÷800＝225%，超過 200%。'),NSELF]),'揭曉：倉庫貨架','剛才想：兩個規定，哪一個先碰到上限？')]],
  ['餐盤裝盒','圓與直線的位置關係',u=>[
   ASK(tx(u,'餐盤裝盒',[AFIG('R5',.3),QB(`長方形淺盒的內部長 24 公分、寬 18 公分。想把一個半徑 9 公分的大圓盤和兩個半徑 4 公分的小圓盤平放進去，不能重疊。擺法如圖：大盤碰到盒子左邊和上下兩邊；兩個小盤都碰到大盤，並分別碰到盒子的上邊和下邊。<div>(1) 大盤和一個小盤的圓心相距多少公分？</div><div>(2) 盒子的長度夠不夠用這種擺法裝進三個圓盤？請說明理由。</div>`)])),
-  REV(tx(u,'餐盤裝盒：對照級分',[LV123('(1) 兩圓外切，9＋4＝13（公分）','看出圓心的上下距離是 9－4＝5，但水平距離算錯或沒有求出總長','水平距離 √(13²－5²)＝12<br>需要的長度 9＋12＋4＝25，25＞24<br>答：不夠，裝不進去'),W('<b>追問：「圖看起來裝得下，為什麼還要算？」</b>'),NSELF]),'揭曉：餐盤裝盒','剛才想：三個圓盤最少需要多長的盒子？')]],
+  REV(tx(u,'餐盤裝盒：對照級分',[LV123('(1) 兩圓外切，9＋4＝13（公分）','看出圓心的上下距離是 9－4＝5，但水平距離算錯或沒有求出總長','水平距離 <span class="rt"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5 L2.6 11 L5.6 18.8 L9.6 .8 H10"/></svg><i>13²－5²</i></span>＝12<br>需要的長度 9＋12＋4＝25，25＞24<br>答：不夠，裝不進去'),W('<b>追問：「圖看起來裝得下，為什麼還要算？」</b>'),NSELF]),'揭曉：餐盤裝盒','剛才想：三個圓盤最少需要多長的盒子？')]],
  ['圓形紙板','弧長與弦',u=>[
   ASK(tx(u,'圓形紙板',[AFIG('R6',.32),QB('一張圓形紙板的圓周長是 36π 公分，圓心是 O。沿著三條一樣長的直線各剪掉一塊，剩下的圖形有三段直線和三段弧，三段弧的長度都是 6π 公分。<div>(1) 原來圓形紙板的半徑是多少公分？</div><div>(2) 剩下圖形的周長是多少公分？</div>')])),
   REV(tx(u,'圓形紙板：對照級分',[LV123('(1) 2π'+I('r')+'＝36π，'+I('r')+'＝18（公分）','算出每段弧的圓心角是 360°×'+FR('6π','36π')+'＝60°，但沒有求出直線的長度','三段直線對的圓心角各是 (360°－3×60°)÷3＝60°<br>兩條半徑夾 60°，是正三角形，每段直線長 18 公分<br>周長 3×18＋3×6π＝54＋18π<br>答：(54＋18π) 公分'),W('<b>追問：「剪掉以後，周長是變長還是變短？」</b>直線比原來的弧短，所以變短。'),NSELF]),'揭曉：圓形紙板','剛才想：直線的長度，要從哪個角找？')]],
@@ -1062,9 +1145,10 @@ const TN = {
  '2 → 3：判斷清楚，說完整':'公告樣卷裡，用不等式求解並正確判斷的作答拿到 3 級分，沒有另外檢驗兩個邊界。用列舉或數值算式的，才需要兩個邊界。另外，(1) 錯但 (2) 達三級分標準，是 2 級分。',
  '這份樣卷，你給幾級分？':'開始互動 g2，約 1 分鐘。樣卷的級分欄已裁掉。',
  '老師先當學生：抽水機題':'開計時器 5 分鐘，再開文字互動 stuck。',
- '抽水機題：對照級分':'接受 24 分鐘、x≥24、2/5 小時。(1) 也可以 3600÷40＝90 公升/分鐘，再乘 60。',
+ '抽水機題：對照級分':'接受 24 分鐘、x≥24、<span class="fr"><i>2</i><i>5</i></span> 小時。(1) 也可以 3600÷40＝90 公升/分鐘，再乘 60。',
  '回到班上：先試一題':'開文字互動 goal，挑 2～3 句念出來。'
 };
+/*模考_S*/Object.assign(TN,mTN);/*模考_E*/
 if(TEACH) BODY.forEach(p=>{ const k=p.title||(p.u!=null?UNITS[p.u][1]:''), k2=p.k==='open'?(p.sub||''):''; if(TN[k2]) p.tn=TN[k2]; else if(TN[k]) p.tn=TN[k]; });
 
 /* ---------- 頁面代號與分享版隱藏 ---------- */
@@ -1115,11 +1199,11 @@ BODY.forEach(p=>{ if(EXT_TITLES.has(p.title)) p.ext=1; });
 const UKEYS = UNITS.map(u=>u[5]);
 const MODS = {}; UKEYS.forEach(k=>MODS[k]=BODY.filter(p=>p.u!=null&&UNITS[p.u][5]===k));
 const LAYERS=[];
-const UMIN = {'開':[10,7],'攻':[25,18],'樣':[15,12],'失':[15,10],'練1':[30,20],'練2':[15,10],'練3':[12,8],'練4':[8,5],'問':[8,5],'收':[5,3],'庫':[0,0],'N1': [5, 4], 'N2': [2, 1], 'N3': [2, 1], 'N4': [10, 7], 'N5': [11, 8], 'N6': [2, 1], 'N7': [2, 1], 'N8': [2, 1], 'N9': [3, 2], 'N10': [2, 1], 'N11': [8, 6], 'N12': [8, 6], 'N13': [5, 4], 'N14': [3, 2], 'N15': [8, 6], 'N16': [8, 6], 'N17': [8, 6], 'R1': [6, 4], 'R2': [6, 4], 'R3': [6, 4], 'R4': [6, 4], 'R5': [6, 4], 'R6': [6, 4], 'R7': [6, 4]};
-const UCOL = {'開':'#475569','攻':'#a5520b','樣':'#b4532f','失':'#7c3aed','練1':'#0f766e','練2':'#0e7490','練3':'#0369a1','練4':'#4d7c0f','問':'#475569','收':'#1d4ed8','庫':'#475569','N1': '#1d4ed8', 'N2': '#1d4ed8', 'N3': '#1d4ed8', 'N4': '#1d4ed8', 'N5': '#1d4ed8', 'N6': '#1d4ed8', 'N7': '#1d4ed8', 'N8': '#1d4ed8', 'N9': '#1d4ed8', 'N10': '#1d4ed8', 'N11': '#0e7490', 'N12': '#0e7490', 'N13': '#0e7490', 'N14': '#7c3aed', 'N15': '#7c3aed', 'N16': '#7c3aed', 'N17': '#475569', 'R1': '#0f766e', 'R2': '#0f766e', 'R3': '#0f766e', 'R4': '#0f766e', 'R5': '#0f766e', 'R6': '#0f766e', 'R7': '#0f766e'};
-const UICO = {'開':'📱','攻':'📱','樣':'📱','失':'📱','練1':'✍','練2':'✍','練3':'✍','練4':'✍','問':'','收':'📱'};
+const UMIN = {'開':[10,7],'攻':[25,18],'樣':[15,12],'失':[15,10],'練1':[30,20],'練2':[15,10],'練3':[12,8],'練4':[8,5],'問':[8,5],'收':[5,3],'庫':[0,0],/*模考_S*/'模':[15,10],/*模考_E*/'N1': [5, 4], 'N2': [2, 1], 'N3': [2, 1], 'N4': [10, 7], 'N5': [11, 8], 'N6': [2, 1], 'N7': [2, 1], 'N8': [2, 1], 'N9': [3, 2], 'N10': [2, 1], 'N11': [8, 6], 'N12': [8, 6], 'N13': [5, 4], 'N14': [3, 2], 'N15': [8, 6], 'N16': [8, 6], 'N17': [8, 6], 'R1': [6, 4], 'R2': [6, 4], 'R3': [6, 4], 'R4': [6, 4], 'R5': [6, 4], 'R6': [6, 4], 'R7': [6, 4]};
+const UCOL = {'開':'#475569','攻':'#a5520b','樣':'#b4532f','失':'#7c3aed','練1':'#0f766e','練2':'#0e7490','練3':'#0369a1','練4':'#4d7c0f','問':'#475569','收':'#1d4ed8','庫':'#475569',/*模考_S*/'模':'#9d174d',/*模考_E*/'N1': '#1d4ed8', 'N2': '#1d4ed8', 'N3': '#1d4ed8', 'N4': '#1d4ed8', 'N5': '#1d4ed8', 'N6': '#1d4ed8', 'N7': '#1d4ed8', 'N8': '#1d4ed8', 'N9': '#1d4ed8', 'N10': '#1d4ed8', 'N11': '#0e7490', 'N12': '#0e7490', 'N13': '#0e7490', 'N14': '#7c3aed', 'N15': '#7c3aed', 'N16': '#7c3aed', 'N17': '#475569', 'R1': '#0f766e', 'R2': '#0f766e', 'R3': '#0f766e', 'R4': '#0f766e', 'R5': '#0f766e', 'R6': '#0f766e', 'R7': '#0f766e'};
+const UICO = {'開':'📱','攻':'📱','樣':'📱','失':'📱','練1':'✍','練2':'✍','練3':'✍','練4':'✍',/*模考_S*/'模':'✍',/*模考_E*/'問':'','收':'📱'};
 
-const DEF_ORDER=['開','攻','樣','失','練1','練2','練3','練4','問','收'];
+const DEF_ORDER=['開','攻','樣','失','練1','練2','練3','練4',/*模考_S*/'模',/*模考_E*/'問','收'];
 /*@@XBANK@@*/const XBANK=[];
 
 const XIDX={}; XBANK.forEach(x=>{ XIDX[x.id]=x; });
@@ -1153,14 +1237,14 @@ function insertX(tok){
   const i=PAGES.findIndex(p=>p.id===tok+'a'); if(i>=0) turnTo(i);
 }
 const ROUTE_KEY='flexRoute_'+(CFG.場次代號||'')+(TEACH?'_t':AFTER?'_a':'_s');
-const normR = r=>{ const o=r.o.slice(), x=(r.x||[]).slice(); LAYERS.forEach(L=>{ if(!o.includes(L)){ const i=o.indexOf('五'); o.splice(i<0?o.length:i,0,L); if(!x.includes(L)) x.push(L); } });
+const normR = r=>{ const o=r.o.slice(), x=(r.x||[]).slice(); /*模考_S*/if(!o.includes('模')) { const j=o.indexOf('問'); o.splice(j<0?o.length:j,0,'模'); }/*模考_E*/ LAYERS.forEach(L=>{ if(!o.includes(L)){ const i=o.indexOf('五'); o.splice(i<0?o.length:i,0,L); if(!x.includes(L)) x.push(L); } });
 
 
   r.h=Array.isArray(r.h)?r.h:[];
                                                                   NQK.forEach(L=>{ if(!o.includes(L)){ const j=o.indexOf('問'); o.splice(j<0?o.length:j,0,L); if(!x.includes(L)) x.push(L); } }); return Object.assign({},r,{o,x,h:(r.h||[]).slice(),p:(r.p&&typeof r.p==='object'&&!Array.isArray(r.p))?JSON.parse(JSON.stringify(r.p)):{}}); };
 /*TRPUB0*/ window.__TRPUB = (()=>{ try{ return !!localStorage.getItem((TEACH?'trPub_':'trPubS_')+(CFG.場次代號||'')); }catch(e){ return false; } })();
 window.__trOK = k=>TEACH||!/^T[1-5]$/.test(k)||!!window.__TRPUB;
-/*ROUTE0*/const ROUTE0={"o":["開","攻","樣","失","練1","練2","練3","練4","N1","N2","N3","N4","N5","N6","N7","N8","N9","N10","N11","N12","N13","N14","N15","N16","N17","R1","R2","R3","R4","R5","R6","R7","問","收"],"x":["N1","N2","N3","N4","N5","N6","N7","N8","N9","N10","N11","N12","N13","N14","N15","N16","N17","R1","R2","R3","R4","R5","R6","R7"],"c":0,"h":[],"p":{}};/*ROUTE0*/
+/*ROUTE0*/const ROUTE0={"o":["開","攻","樣","失","練1","練2","練3","練4","模","N1","N2","N3","N4","N5","N6","N7","N8","N9","N10","N11","N12","N13","N14","N15","N16","N17","R1","R2","R3","R4","R5","R6","R7","問","收"],"x":["N1","N2","N3","N4","N5","N6","N7","N8","N9","N10","N11","N12","N13","N14","N15","N16","N17","R1","R2","R3","R4","R5","R6","R7"],"c":0,"h":[],"p":{}};/*ROUTE0*/
 let ROUTE=normR((!TEACH&&ROUTE0&&Array.isArray(ROUTE0.o))?ROUTE0:{o:DEF_ORDER.slice(),x:[],c:0});
 try{ const r=JSON.parse(localStorage.getItem(ROUTE_KEY)||'null'); if(r&&Array.isArray(r.o)) ROUTE=normR(r); }catch(e){}
 let PAGES=[], UNIT_START=[], TOCU=[];
@@ -1180,7 +1264,7 @@ function buildPages(){
   TOCU=seen;
   const H=Math.ceil(seen.length/2), LASTU=TEACH&&ax>=0?ax:seen[seen.length-1];
   PAGES=[{k:'coverL',id:'cover'},{k:'coverR',id:'cover2'},...body];
-  const noCol=/*COLO*/((!TEACH&&!AFTER)||(TEACH&&PREVIEW_STU))&&!!(VIS_OV&&VIS_OV.colophon);   /* 分享版可以不放「關於這本書」（👁 分享版面板設定） */
+  const noCol=true;   /* 分享版可以不放「關於這本書」（👁 分享版面板設定） */
   if((PAGES.length+(noCol?1:0))%2) PAGES.push({k:'blank',u:LASTU,id:'blank'});
   if(!noCol) PAGES.push({k:'colophon',u:LASTU,id:'colophon'});
   PAGES.push({k:'back',u:LASTU,id:'back'});
@@ -1535,12 +1619,12 @@ function pageInner(p){
 buildPages();
 const IS_AUD = (typeof window!=='undefined') && (window.name==='aiprep_aud' || /aud/.test(location.hash));
 const PRESETS = [
- ['完整版（約 143 分）',{o:DEF_ORDER.slice(),x:[],c:0}],
- ['約 85 分：級分、樣卷、學習單 1',{o:DEF_ORDER.slice(),x:['失','練2','練3','練4','問'],c:0}],
- ['約 50 分：級分與樣卷',{o:DEF_ORDER.slice(),x:['失','練1','練2','練3','練4','問','收'],c:0}],
- ['只帶四張學習單',{o:DEF_ORDER.slice(),x:['開','攻','樣','失','問'],c:0}]];
+ ['完整版（全部單元）',{o:DEF_ORDER.slice(),x:[],c:0}],
+ ['約 85 分：級分、樣卷、學習單 1',{o:DEF_ORDER.slice(),x:[/*模考_S*/'模',/*模考_E*/'失','練2','練3','練4','問'],c:0}],
+ ['約 50 分：級分與樣卷',{o:DEF_ORDER.slice(),x:[/*模考_S*/'模',/*模考_E*/'失','練1','練2','練3','練4','問','收'],c:0}],
+ ['只帶四張學習單',{o:DEF_ORDER.slice(),x:[/*模考_S*/'模',/*模考_E*/'開','攻','樣','失','問'],c:0}]];
 const NEED_MAP = {};
-const SKIP_ORDER = ['問','練4','練3','練2','失','收','開','樣','練1','攻'];
+const SKIP_ORDER = [/*模考_S*/'模',/*模考_E*/'問','練4','練3','練2','失','收','開','樣','練1','攻'];
 const curPage = ()=>PAGES[cur]||PAGES[0];
 const curId = ()=>(curPage()||{}).id||'';
 function unitKeyAt(i){ for(let j=i;j>=0;j--){ const p=PAGES[j]; if(p&&p.xk) return p.xk; if(p&&p.gen) return 'Q'+p.id.slice(1,-1); if(p&&p.u!=null&&UNITS[p.u]&&UNITS[p.u][5]!=='附錄'&&UNITS[p.u][5]!=='庫') return UNITS[p.u][5]; } return ROUTE.o[0]; }
@@ -1869,7 +1953,7 @@ body.dk-nosel{user-select:none;-webkit-user-select:none;cursor:grabbing}
 #fxtoast button{font:inherit;border:none;border-radius:8px;padding:3px 10px;cursor:pointer;background:var(--paper);color:var(--ink)}
 #fxtoast button.x{background:transparent;color:var(--paper)}
 body.aud #fxd,body.aud #fxtoast{display:none}`;
-const UTH = {'開':()=>IMG.q115_1,'攻':()=>IMG.s2,'樣':()=>IMG.sA,'失':()=>IMG.q113_2,'練1':()=>IMG.ws1s1,'練2':()=>IMG.ws2s1,'練3':()=>IMG.bridge,'練4':()=>IMG.ws4s1};
+const UTH = {'開':()=>IMG.q115_1,'攻':()=>IMG.s2,'樣':()=>IMG.sA,'失':()=>IMG.q113_2,'練1':()=>IMG.ws1s1,'練2':()=>IMG.ws2s1,'練3':()=>IMG.bridge,'練4':()=>IMG.ws4s1,/*模考_S*/'模':()=>IMG.mkA/*模考_E*/};
 NQ_SEC.forEach((x,i)=>{ UTH['N'+(i+1)]=()=>NQ[x[2][0]-1]; }); Object.keys(FIGS).forEach(k=>{ UTH[k]=()=>'data:image/svg+xml,'+encodeURIComponent(FIGS[k]); });
 
 const UGL = {'包':'🧳','序':'📣','一':'📈','七':'📈','八':'🎒'};
