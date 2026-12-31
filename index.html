@@ -599,7 +599,14 @@ html body .cov0 h1{font-size:min(4.6em,9.6cqw)}
 @container (orientation: landscape) and (max-aspect-ratio: 1.5){html body .cov0-art{top:39%;bottom:auto;right:3%;width:46%;height:40%}}   /* 11/24 A4 PDF 封面：圖表避開主標 */
 @container (orientation: portrait){html body .cov0-art{top:43%;bottom:auto;right:4%;width:60%;height:24%}}
 html body .pg:not(.wide) .gbar{font-size:12px;right:8px}html body .pg:not(.wide) .gw{font-size:13px}.wsp{display:flex;gap:calc(var(--ph)*.03);justify-content:center;flex:none;width:100%}.wsp .shot{flex:none;min-width:0;max-width:47%}.wsp img{display:block;height:calc(var(--ph)*.62)!important;max-height:none!important;width:auto!important;max-width:100%;object-fit:contain;background:#fff}.wsp.n3 .shot{max-width:31.5%}.pg:not(.wide) .wsp img{height:auto!important}html body .pg.wide .qbig .shot:is([data-z="sA"],[data-z="sB"],[data-z="sC"],[data-z="q115_2"],[data-z="q113_2"]) img{max-height:calc(var(--ph)*.56)!important}html body .pg.wide .sl-one .wsp img{max-height:none!important}html body .pg.wide .qbig .shot[data-z="s2"] img{max-height:calc(var(--ph)*.56)!important}html body .pg.glk .dlrow{visibility:hidden}.sst .tx b{white-space:nowrap}.dlrow{display:flex;gap:.8em;justify-content:center;flex:none;position:relative;z-index:9}.dlb{display:inline-block;background:var(--accent);color:#fff!important;font-weight:900;text-decoration:none;border-radius:99px;padding:.35em 1.2em;font-size:calc(var(--ph)*.026);white-space:nowrap}.dlb:hover{filter:brightness(1.1)}
-.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;font-size:.82em;margin:0 .14em;white-space:nowrap}.fr i,.rt i{font-style:normal}.fr i{padding:0 .22em}.fr i:first-child{border-bottom:.075em solid currentColor}.rt{display:inline-flex;align-items:stretch;white-space:nowrap;line-height:1;vertical-align:-.1em;margin:0 .06em}.rt svg{width:.5em;height:auto;overflow:visible;flex:none}.rt path{fill:none;stroke:currentColor;stroke-width:.075em;vector-effect:non-scaling-stroke}.rt i{border-top:.075em solid currentColor;padding:.06em .08em 0 .04em}.rt i em,.fr i em{font-style:italic}html body .pg .sl-open>.sl-r .op-name,html body .pg .sl-head:has(>.op-no[data-sec]) .op-name{color:#fff!important}</style>
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;font-size:.82em;margin:0 .14em;white-space:nowrap}.fr i,.rt i{font-style:normal}.fr i{padding:0 .22em}.fr i:first-child{border-bottom:.075em solid currentColor}.rt{display:inline-flex;align-items:stretch;white-space:nowrap;line-height:1;vertical-align:-.1em;margin:0 .06em}.rt svg{width:.5em;height:auto;overflow:visible;flex:none}.rt path{fill:none;stroke:currentColor;stroke-width:.075em;vector-effect:non-scaling-stroke}.rt i{border-top:.075em solid currentColor;padding:.06em .08em 0 .04em}.rt i em,.fr i em{font-style:italic}html body .pg .sl-open>.sl-r .op-name,html body .pg .sl-head:has(>.op-no[data-sec]) .op-name{color:#fff!important}/*模考_S*/html body .moq{display:flex;flex-direction:column;gap:.5em;width:100%;flex:none}
+html body .moi{display:flex;justify-content:center;gap:1em}html body .moi figure{margin:0;padding:0;flex:0 1 auto;min-width:0;display:flex;flex-direction:column;align-items:center;border:none;box-shadow:none;background:none}
+html body .moi img{display:block;max-width:100%;width:auto;height:auto;max-height:calc(var(--ph)*.21);object-fit:contain;border-radius:0}
+html body .moi figcaption{font-size:.72em;font-weight:700;color:#475569;line-height:1.3}
+html body .mot{line-height:1.5;color:#14202b;min-width:0}html body .mot p{margin:0 0 .25em}html body .mot p.q{display:flex;gap:.35em}html body .mot p.q>span:first-child{flex:none}html body .mot u{text-underline-offset:.16em}
+html body .pg.wide .moq{flex-direction:row;align-items:center;gap:1.1em}html body .pg.wide .moi{flex:0 0 41%}html body .pg.wide .mot{flex:1}
+html body .pg.wide .moq.two .moi{flex:0 0 auto;flex-direction:column;gap:.35em}html body .pg.wide .moi img{max-height:calc(var(--ph)*.6)}html body .pg.wide .moq.two .moi img{max-height:calc(var(--ph)*.265)}html body .pg.wide .moq.two .mot{font-size:1.28em;line-height:1.42}/*模考_E*/
+</style>
 </head><body><header class="top">
   <div class="brand">會考非選研習<b>分享版</b></div>
   <div class="chap" id="chap"></div>
@@ -651,7 +658,7 @@ const AFTER=false;
 const CFG={"場次代號": "非選擇題研習_v2", "學員網址": "https://ryansu2021.github.io/exam-nonchoice-k3w8/", "課後網址": "", "研習名稱": "備戰會考非選擇題：從 0 級分走到 3 級分", "主標": "備戰會考非選擇題", "副標": "從 0 級分走到 3 級分", "簡稱": "會考非選研習", "對象": "國中數學教師", "日期": "", "地點": "", "講師": "蘇恭弘・數學王子", "主辦": "臺南市新課綱創思與教學研發中心", "互動網址": "https://script.google.com/macros/s/AKfycbywM_mnROnKxYB7pGfNTJBBYoEDJ5VvGZ8Jys7v-75I5b9oa4qHb1r7qLJzj7ulXz6m7A/exec", "_母版版本": "v1.6（2026-10-26）・會考分析版"};
 const ED_SRC = TEACH ? document.documentElement.outerHTML : '';   /* 講師版：下載分享版／課後版用 */
 /* ================= 內容（臺南市全市版・會考分析研習） ================= */
-const IMG = {"q115_1": "a/b540680e93cb9a7c.webp", "s2": "a/f8aafe4916177e69.webp", "ws1s1": "a/c903ba7c89525c29.webp", "ws1s2": "a/c88e91cc1972961d.webp", "sA": "a/a6a9b14fb41a71f0.webp", "sB": "a/aa4c0902f7394def.webp", "sC": "a/19625d0a5bb66b4b.webp", "q111_2": "a/fa8d396dfa1751b5.webp", "q115_2": "a/38528cd11a24654c.webp", "q113_2": "a/1ff4a6f04049d186.webp", "bridge": "a/7b97f7da5aaa18ff.webp", "ws2s1": "a/12d220b3d3ca0c78.webp", "ws2s2": "a/50dd2c4fc8ff47d9.webp", "ws2s3": "a/88d5947eb2b671a9.webp", "ws3s1": "a/fb1079120c15ad05.webp", "ws3s2": "a/d60af62377aa7228.webp", "ws4s1": "a/974b68bd0e60362a.webp", "ws4s2": "a/917e016e5186e933.webp", "mkA": "a/8aa192a0aa5d03ba.webp", "mkC": "a/9577317fef2ed010.webp", "mkG": "a/33d94a80e8540040.webp"};
+const IMG = {"q115_1": "a/b540680e93cb9a7c.webp", "s2": "a/f8aafe4916177e69.webp", "ws1s1": "a/c903ba7c89525c29.webp", "ws1s2": "a/c88e91cc1972961d.webp", "sA": "a/a6a9b14fb41a71f0.webp", "sB": "a/aa4c0902f7394def.webp", "sC": "a/19625d0a5bb66b4b.webp", "q111_2": "a/fa8d396dfa1751b5.webp", "q115_2": "a/38528cd11a24654c.webp", "q113_2": "a/1ff4a6f04049d186.webp", "bridge": "a/7b97f7da5aaa18ff.webp", "ws2s1": "a/12d220b3d3ca0c78.webp", "ws2s2": "a/50dd2c4fc8ff47d9.webp", "ws2s3": "a/88d5947eb2b671a9.webp", "ws3s1": "a/fb1079120c15ad05.webp", "ws3s2": "a/d60af62377aa7228.webp", "ws4s1": "a/974b68bd0e60362a.webp", "ws4s2": "a/917e016e5186e933.webp", "mkA": "a/87f59c6fde973d8a.webp", "mkB": "a/8a40e9b22721fedc.webp", "mkC": "a/9577317fef2ed010.webp", "mkG": "a/33d94a80e8540040.webp"};
 const DOC = {"ws1s": "a/de70d26c998a026d.pdf", "ws2s": "a/f4679458248f6a63.pdf", "ws3s": "a/01841597d26edb86.pdf", "ws4s": "a/38285571d6cfd7ea.pdf"};
 const C = {indigo:'var(--c-indigo)', red:'var(--c-red)', orange:'var(--c-orange)', green:'var(--c-green)'};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -1004,6 +1011,8 @@ const mNB = t=>`<span style="white-space:nowrap">${t}</span>`;
 const mE = mFR('<em>x</em>－2','5');
 const mSRC = N('題目出處：翰林 115 學年度國中教育會考模擬測驗　數學 1–4 冊　非選擇題。');
 const mGD = N('依據：翰林模考評分指引與樣卷說明。「不到 3 級分」是依 3 級分敘述推論，指引沒有明列。');
+/* 原題全文：單頁左圖右文，書頁上圖下文 */
+const mOQ = (imgs,ps,qs)=>RAW(`<div class="moq${imgs.length>1?' two':''}"><div class="moi">${imgs.map(([k,c])=>`<figure class="shot" data-z="${k}" data-c="${c}"><img src="${IMG[k]}" alt="${c}"><figcaption>${c}</figcaption></figure>`).join('')}</div><div class="mot">${ps.map(t=>`<p>${t}</p>`).join('')}${qs.map((t,i)=>`<p class="q"><span>(${i+1})</span><span>${t}</span></p>`).join('')}</div></div>`);
 const pgMock = (u,a)=>{ const t=a==='t'; return [
  op(u,'答案找到了，還要說明「只有這些」。',[TB(['題目','要找什麼','再問自己'],[
     ['衛生紙比價','所有可能的原價','怎麼知道<b>沒有漏掉</b>？'],
@@ -1013,9 +1022,12 @@ const pgMock = (u,a)=>{ const t=a==='t'; return [
     ['3 分','學生自己寫','不規定方法，列表、畫圖都可以'],
     ['2 分','評一份作答','先舉手給分，再說理由'],
     ['2 分','對照級分','問：「少了哪一句，才停在這裡？」']]),W('<b>兩題共約 15 分鐘。</b>時間不夠，只做衛生紙題。'),W('<b>適合：</b>會找答案，但過程寫不完整的學生。')])]:[]),
- ASK(tx(u,'衛生紙比價：你會怎麼找 x？',[QSHOT('mkA',.34,'左：圖（十八）　右：圖（十九）'),
-   RAW('<div class="qbox"><div><u>小風</u>想購買 A 牌衛生紙，<u>歡樂購物</u>與<u>天天購物</u>的優惠如圖（十八）（左）與圖（十九）（右）。<div>(1) 在<u>天天購物</u>購買 2 箱，則每一抽衛生紙的平均價格為多少元？（請以科學記號表示）</div><div>(2) <u>小風</u>原本預計在<u>歡樂購物</u>購買 12 串，但須加運費，後來發現在<u>天天購物</u>購買的總花費比較便宜。若<u>歡樂購物</u>一串的原價為 <i>x</i> 元，且 <i>x</i> 為整數，則 <i>x</i> 的值可能為多少？</div></div></div>'),
-   N('題目出處：翰林 115 學年度國中教育會考模擬測驗　數學 1–4 冊　非選擇題第 1 題（題幹略有精簡）。')])),
+ ASK(tx(u,'衛生紙比價：你會怎麼找 x？',[mOQ([['mkA','圖（十八）'],['mkB','圖（十九）']],
+   ['<u>小風</u>想購買 <i>A</i> 牌衛生紙，在網路上找到了<u>歡樂購物</u>與<u>天天購物</u>兩家電商平臺，皆有 <i>A</i> 牌衛生紙的購買優惠，圖（十八）與圖（十九）分別為其優惠的內容。',
+    '請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：'],
+   ['若<u>小風</u>選擇在<u>天天購物</u>購買 2 箱 <i>A</i> 牌衛生紙，則每一抽衛生紙的平均價格為多少元？（請以科學記號表示）',
+    '<u>小風</u>原本預計在<u>歡樂購物</u>購買 12 串 <i>A</i> 牌衛生紙，但在<u>歡樂購物</u>購買須加運費，後來經過比價發現，在<u>天天購物</u>購買的總花費比較便宜。若<u>歡樂購物</u>一串 <i>A</i> 牌衛生紙的原價為 <i>x</i> 元，且 <i>x</i> 為整數，則 <i>x</i> 的值可能為多少？']),
+   N('題目出處：翰林 115 學年度國中教育會考模擬測驗　數學 1–4 冊　非選擇題第 1 題。')])),
  REV(tx(u,'兩個條件，就是兩個界限',[TB(['題目的話','折後貨款','x 的界限'],[
     ['天天購物較便宜',WR('加 80 元超過 1044 元，所以超過 964 元',7),'<b>下界</b> '+mNB('89.25…')],
     ['歡樂購物須加運費','不到 1000 元','<b>上界</b> '+mNB('92.59…')]]),
@@ -1040,9 +1052,12 @@ const pgMock = (u,a)=>{ const t=a==='t'; return [
     ['用方程式','先找「剛好」：'+mNB('10.8<i>x</i>＋80＝1044')+'、'+mNB('10.8<i>x</i>＝1000')],
     ['畫圖','要在 1044 上方，又還沒掉到免運']]),
    W('<b>方法可以不同，兩個界限都要出現。</b>')]),
- ASK(tx(u,'甜點競賽：選手有多少人？',[QSHOT('mkC',.36,'圖（二十）'),
-   RAW('<div class="qbox"><div><u>SWEET 甜點公司</u>舉辦世界甜點大賞競賽，競賽辦法如圖（二十）。<div>(1) 若參賽選手有 <i>x</i> 人，則評審人數為多少人？（請以 <i>x</i> 表示）</div><div>(2) 每份甜點使用 1 個免洗餐盤盛裝，但有 3 位評審自備環保盤子，不需使用免洗餐盤。若當天總共使用了 148 個免洗餐盤，則參賽選手有多少人？</div></div></div>'),
-   N('題目出處：翰林 115 學年度國中教育會考模擬測驗　數學 1–4 冊　非選擇題第 2 題（題幹略有精簡）。')])),
+ ASK(tx(u,'甜點競賽：選手有多少人？',[mOQ([['mkC','圖（二十）']],
+   ['<u>SWEET 甜點公司</u>舉辦世界甜點大賞競賽，競賽辦法如圖（二十）所示。',
+    '請根據上述資訊回答下列問題，完整寫出你的解題過程並詳細解釋：'],
+   ['若參賽選手有 <i>x</i> 人，則評審人數為多少人？（請以 <i>x</i> 表示）',
+    '承 (1)，已知比賽當天每份甜點均會使用 1 個免洗餐盤盛裝，但有 3 位評審自備環保盤子，因此他們 3 人不需使用免洗餐盤。若比賽結束後，主辦單位統計當天總共使用了 148 個免洗餐盤，則此次競賽的參賽選手有多少人？']),
+   N('題目出處：翰林 115 學年度國中教育會考模擬測驗　數學 1–4 冊　非選擇題第 2 題。')])),
  REV(tx(u,'先寫關係，再檢查所有因數',[W('評審 '+mE+' 人。<b>餐盤數＝選手人數×用餐盤的評審人數</b>：'+mNB('<i>x</i>（'+mE+'－3）＝148')+'。'),
    TB(['用餐盤的評審','選手（5 倍多 2）','選手（148÷評審）','判斷'],[
     ['1','22','148',mNB('不合')],['2','27','74',mNB('不合')],['<b>4</b>','<b>37</b>','<b>37</b>',mNB('<b>相同</b>')],['37','202','4',mNB('不合')],['74','387','2',mNB('不合')],['148','757','1',mNB('不合')]]),
