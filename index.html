@@ -1355,9 +1355,10 @@ function flowmap(){
 .sst .tx b{display:block;font-size:1.05em;line-height:1.25;margin:.2em 0 .1em}
 .sst .tx .ac{font-size:.78em;color:var(--ink2);line-height:1.35}
 .sst .lb{font-size:.78em!important}
-.bend{position:absolute;top:1.15em;height:9em;width:calc(var(--cw) / 2 + .2em);border:.6em solid var(--c);margin-top:-.3em;box-sizing:border-box}
-.bend.R{right:-.2em;border-left:none;border-radius:0 4.5em 4.5em 0}
-.bend.L{left:-.2em;border-right:none;border-radius:4.5em 0 0 4.5em}
+.bend{position:absolute;top:1.15em;height:9.6em;width:calc(var(--cw) / 2 + .2em);border:.6em solid var(--c);margin-top:-.3em;box-sizing:border-box}
+.bend.R{right:-.2em;border-left:none;border-radius:0 4.8em 4.8em 0}
+.bend.L{left:-.2em;border-right:none;border-radius:4.8em 0 0 4.8em}
+.sst .tx .ic{position:absolute;margin:.15em 0 0 .3em;line-height:1.2;white-space:nowrap}.pg.wide .fmaph{padding-top:.35em}
 .pg.wide .fmaph .lg{justify-content:flex-start;font-size:.8em;margin-top:.2em}
 .fmap .pp,.fmaph .pp{font-family:var(--f-mono,monospace);font-weight:800;color:var(--c);font-size:.8em;margin-top:.15em}
 </style>`;
@@ -1368,7 +1369,7 @@ function flowmap(){
   const NR=Math.ceil(R.length/5), PR=Math.ceil(R.length/NR);
   let sn=''; for(let r=0;r<NR;r++){ const part=R.slice(r*PR,(r+1)*PR), rev=r%2===1, lastRow=r===NR-1;
     sn+=`<div class="srow${rev?' rev':''}">`+part.map((x,j)=>{ const gi=r*PR+j;
-      return `<div class="sst${j===0?' rf':''}${j===part.length-1?' rl':''}" style="--c:${x.c}" data-ukey="${x.k}"><span class="h a"></span><span class="h b"></span><span class="dot">${gi+1}</span><div class="tx"><span class="lb">${x.lb}</span> ${x.ic}<b>${x.title}</b><div class="ac">${x.ac}</div><div class="pp">${pgOf(x.k)}</div></div></div>`; }).join('')+
+      return `<div class="sst${j===0?' rf':''}${j===part.length-1?' rl':''}" style="--c:${x.c}" data-ukey="${x.k}"><span class="h a"></span><span class="h b"></span><span class="dot">${gi+1}</span><div class="tx"><span class="lb">${x.lb}</span>${x.ic?` <span class="ic">${x.ic}</span>`:""}<b>${x.title}</b><div class="ac">${x.ac}</div><div class="pp">${pgOf(x.k)}</div></div></div>`; }).join('')+
       (lastRow?'':`<div class="bend ${rev?'L':'R'}" style="--c:${part[part.length-1].c}"></div>`)+`</div>`; }
   return css+`<div class="fmap">${body}${bar}${lg}</div><div class="fmaph"><div class="snk" style="--cw:calc(100% / ${PR})">${sn}</div>${lg}</div>`;
 }
